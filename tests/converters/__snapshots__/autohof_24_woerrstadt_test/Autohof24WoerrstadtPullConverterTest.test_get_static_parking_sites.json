@@ -1,0 +1,28 @@
+[
+  {
+    "address": "4 Sophie-Opel-Straße, 55286 Wörrstadt",
+    "capacity": 93,
+    "external_identifiers": [],
+    "has_realtime_data": true,
+    "lat": "49.84015",
+    "lon": "8.14296",
+    "name": "Parkhaus 1",
+    "operator_name": "Autohof 24",
+    "park_and_ride_type": [],
+    "purpose": "CAR",
+    "restrictions": [
+      {
+        "capacity": 93,
+        "hours": null,
+        "max_stay": null,
+        "realtime_capacity": null,
+        "realtime_free_capacity": null,
+        "type": "TRUCK"
+      }
+    ],
+    "static_data_updated_at": "2026-11-01T07:21:36Z",
+    "tags": [],
+    "type": "OFF_STREET_PARKING_GROUND",
+    "uid": "DE000000-2000-0000-0000-0321208000000"
+  }
+]

@@ -1,0 +1,87 @@
+[
+  {
+    "capacity": 54,
+    "external_identifiers": [],
+    "has_realtime_data": true,
+    "lat": "52.37633",
+    "lon": "9.90426",
+    "name": "Ahlten",
+    "park_and_ride_type": [
+      "YES"
+    ],
+    "purpose": "CAR",
+    "restrictions": [],
+    "static_data_updated_at": "2026-11-01T08:24:32Z",
+    "tags": [],
+    "type": "OFF_STREET_PARKING_GROUND",
+    "uid": "ahlten"
+  },
+  {
+    "capacity": 170,
+    "external_identifiers": [],
+    "has_realtime_data": true,
+    "lat": "52.57984",
+    "lon": "9.72825",
+    "name": "Bennemühlen",
+    "park_and_ride_type": [
+      "YES"
+    ],
+    "purpose": "CAR",
+    "restrictions": [
+      {
+        "capacity": 4,
+        "hours": null,
+        "max_stay": null,
+        "realtime_capacity": null,
+        "realtime_free_capacity": null,
+        "type": "DISABLED"
+      }
+    ],
+    "static_data_updated_at": "2026-11-01T08:24:32Z",
+    "tags": [],
+    "type": "OFF_STREET_PARKING_GROUND",
+    "uid": "bennemuehlen"
+  },
+  {
+    "capacity": 388,
+    "external_identifiers": [],
+    "has_realtime_data": true,
+    "lat": "52.42338",
+    "lon": "9.452",
+    "name": "Wunstorf Nord (Nähe B441)",
+    "park_and_ride_type": [
+      "YES"
+    ],
+    "purpose": "CAR",
+    "restrictions": [
+      {
+        "capacity": 2,
+        "hours": null,
+        "max_stay": null,
+        "realtime_capacity": null,
+        "realtime_free_capacity": null,
+        "type": "CHARGING"
+      },
+      {
+        "capacity": 3,
+        "hours": null,
+        "max_stay": null,
+        "realtime_capacity": null,
+        "realtime_free_capacity": null,
+        "type": "DISABLED"
+      },
+      {
+        "capacity": 8,
+        "hours": null,
+        "max_stay": null,
+        "realtime_capacity": null,
+        "realtime_free_capacity": null,
+        "type": "WOMEN"
+      }
+    ],
+    "static_data_updated_at": "2026-11-01T08:24:32Z",
+    "tags": [],
+    "type": "OFF_STREET_PARKING_GROUND",
+    "uid": "wunstorf-nordseite"
+  }
+]

@@ -18,7 +18,7 @@ class NrwDisabledPullConverter(
     """
     The data is not valid DATEX II: the data offer declares DATEX II 2.3 as XML, but the publication is JSON in the
     structure of a DATEX II v3 ParkingPublicationLight. So no parking site can be imported. There is no realtime data,
-    so just the static subscription is needed.
+    so just the static subscription is needed. See https://github.com/datex2-tools/datex2-publications-issues/issues/10
     """
 
     config_key = 'NRW_DISABLED'

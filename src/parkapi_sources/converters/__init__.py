@@ -6,6 +6,7 @@ Use of this source code is governed by an MIT-style license that can be found in
 from .aachen import AachenPullConverter
 from .aalen import AalenPullConverter
 from .apcoa import ApcoaPullConverter
+from .autohof_24 import Autohof24LeipzigPullConverter, Autohof24WoerrstadtPullConverter
 from .bahn_v2 import BahnV2PullConverter
 from .base_converter import BaseConverter
 from .basel import BaselPullConverter
@@ -113,6 +114,7 @@ from .ulm import UlmPullConverter
 from .ulm_sensors import UlmSensorsPullConverter
 from .velobrix import VelobrixPullConverter
 from .vgn import VgnPullConverter
+from .vmz_niedersachsen import VmzNiedersachsenPullConverter
 from .vrn_p_r import VrnParkAndRidePullConverter
 from .vrs import VrsBondorfPullConverter, VrsKirchheimPullConverter, VrsNeustadtPullConverter, VrsVaihingenPullConverter
 from .vrs_p_r import VrsParkAndRidePushConverter
