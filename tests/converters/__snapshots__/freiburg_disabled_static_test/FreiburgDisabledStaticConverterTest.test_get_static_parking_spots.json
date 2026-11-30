@@ -43,6 +43,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "280"
   },
   {
@@ -88,6 +89,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "282"
   },
   {
@@ -133,6 +135,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "283"
   },
   {
@@ -178,6 +181,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "285"
   },
   {
@@ -224,6 +228,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "284"
   },
   {
@@ -269,6 +274,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "286"
   },
   {
@@ -314,6 +320,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "287"
   },
   {
@@ -359,6 +366,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "290"
   },
   {
@@ -405,6 +413,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "288"
   },
   {
@@ -451,6 +460,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "289"
   },
   {
@@ -497,6 +507,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "291"
   },
   {
@@ -543,6 +554,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "292"
   },
   {
@@ -589,6 +601,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "293"
   },
   {
@@ -635,6 +648,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "294"
   },
   {
@@ -681,6 +695,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "295"
   },
   {
@@ -727,6 +742,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "296"
   },
   {
@@ -773,6 +789,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "297"
   },
   {
@@ -819,6 +836,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "298"
   },
   {
@@ -865,6 +883,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "299"
   },
   {
@@ -911,6 +930,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "300"
   },
   {
@@ -956,6 +976,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "301"
   },
   {
@@ -1005,6 +1026,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "304"
   },
   {
@@ -1051,6 +1073,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "309"
   },
   {
@@ -1096,6 +1119,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "310"
   },
   {
@@ -1141,6 +1165,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "311"
   },
   {
@@ -1186,6 +1211,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "312"
   },
   {
@@ -1275,6 +1301,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "305"
   },
   {
@@ -1321,6 +1348,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "306"
   },
   {
@@ -1367,6 +1395,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "307"
   },
   {
@@ -1413,6 +1442,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "308"
   },
   {
@@ -1458,6 +1488,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "313"
   },
   {
@@ -1503,6 +1534,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "314"
   },
   {
@@ -1548,6 +1580,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "319"
   },
   {
@@ -1594,6 +1627,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "302"
   },
   {
@@ -1639,6 +1673,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "317"
   },
   {
@@ -1684,6 +1719,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "316"
   },
   {
@@ -1730,6 +1766,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "318"
   },
   {
@@ -1776,6 +1813,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "320"
   },
   {
@@ -1822,6 +1860,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "227"
   },
   {
@@ -1868,6 +1907,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "228"
   },
   {
@@ -1914,6 +1954,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "229"
   },
   {
@@ -1960,6 +2001,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "118"
   },
   {
@@ -2006,6 +2048,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "129"
   },
   {
@@ -2052,6 +2095,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "160"
   },
   {
@@ -2098,6 +2142,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "65"
   },
   {
@@ -2143,6 +2188,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "281"
   },
   {
@@ -2189,6 +2235,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "141"
   },
   {
@@ -2235,6 +2282,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "58"
   },
   {
@@ -2281,6 +2329,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "303"
   },
   {
@@ -2327,6 +2376,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "13"
   },
   {
@@ -2377,6 +2427,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "14"
   },
   {
@@ -2423,6 +2474,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "1"
   },
   {
@@ -2469,6 +2521,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "2"
   },
   {
@@ -2515,6 +2568,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "3"
   },
   {
@@ -2568,6 +2622,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "4"
   },
   {
@@ -2622,6 +2677,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "5"
   },
   {
@@ -2676,6 +2732,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "6"
   },
   {
@@ -2722,6 +2779,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "7"
   },
   {
@@ -2767,6 +2825,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "8"
   },
   {
@@ -2813,6 +2872,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "9"
   },
   {
@@ -2859,6 +2919,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "10"
   },
   {
@@ -2905,6 +2966,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "11"
   },
   {
@@ -2951,6 +3013,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "12"
   },
   {
@@ -2997,6 +3060,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "15"
   },
   {
@@ -3043,6 +3107,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "16"
   },
   {
@@ -3089,6 +3154,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "17"
   },
   {
@@ -3135,6 +3201,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "18"
   },
   {
@@ -3181,6 +3248,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "19"
   },
   {
@@ -3226,6 +3294,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "20"
   },
   {
@@ -3271,6 +3340,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "21"
   },
   {
@@ -3321,6 +3391,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "52"
   },
   {
@@ -3366,6 +3437,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "23"
   },
   {
@@ -3420,6 +3492,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "24"
   },
   {
@@ -3474,6 +3547,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "25"
   },
   {
@@ -3519,6 +3593,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "26"
   },
   {
@@ -3572,6 +3647,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "28"
   },
   {
@@ -3625,6 +3701,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "29"
   },
   {
@@ -3678,6 +3755,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "30"
   },
   {
@@ -3723,6 +3801,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "31"
   },
   {
@@ -3769,6 +3848,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "32"
   },
   {
@@ -3815,6 +3895,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "33"
   },
   {
@@ -3861,6 +3942,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "34"
   },
   {
@@ -3915,6 +3997,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "35"
   },
   {
@@ -3961,6 +4044,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "36"
   },
   {
@@ -4006,6 +4090,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "37"
   },
   {
@@ -4051,6 +4136,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "38"
   },
   {
@@ -4096,6 +4182,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "39"
   },
   {
@@ -4142,6 +4229,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "40"
   },
   {
@@ -4187,6 +4275,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "41"
   },
   {
@@ -4233,6 +4322,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "42"
   },
   {
@@ -4279,6 +4369,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "43"
   },
   {
@@ -4324,6 +4415,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "44"
   },
   {
@@ -4370,6 +4462,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "45"
   },
   {
@@ -4415,6 +4508,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "46"
   },
   {
@@ -4461,6 +4555,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "47"
   },
   {
@@ -4506,6 +4601,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "48"
   },
   {
@@ -4551,6 +4647,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "49"
   },
   {
@@ -4596,6 +4693,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "50"
   },
   {
@@ -4641,6 +4739,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "51"
   },
   {
@@ -4686,6 +4785,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "53"
   },
   {
@@ -4731,6 +4831,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "54"
   },
   {
@@ -4776,6 +4877,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "55"
   },
   {
@@ -4822,6 +4924,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "56"
   },
   {
@@ -4875,6 +4978,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "59"
   },
   {
@@ -4920,6 +5024,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "60"
   },
   {
@@ -4966,6 +5071,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "61"
   },
   {
@@ -5012,6 +5118,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "62"
   },
   {
@@ -5058,6 +5165,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "64"
   },
   {
@@ -5104,6 +5212,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "66"
   },
   {
@@ -5150,6 +5259,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "67"
   },
   {
@@ -5196,6 +5306,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "68"
   },
   {
@@ -5242,6 +5353,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "69"
   },
   {
@@ -5288,6 +5400,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "70"
   },
   {
@@ -5334,6 +5447,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "71"
   },
   {
@@ -5380,6 +5494,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "73"
   },
   {
@@ -5426,6 +5541,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "74"
   },
   {
@@ -5472,6 +5588,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "75"
   },
   {
@@ -5518,6 +5635,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "76"
   },
   {
@@ -5564,6 +5682,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "77"
   },
   {
@@ -5610,6 +5729,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "78"
   },
   {
@@ -5656,6 +5776,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "79"
   },
   {
@@ -5702,6 +5823,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "80"
   },
   {
@@ -5748,6 +5870,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "81"
   },
   {
@@ -5794,6 +5917,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "82"
   },
   {
@@ -5847,6 +5971,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "83"
   },
   {
@@ -5892,6 +6017,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "84"
   },
   {
@@ -5938,6 +6064,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "86"
   },
   {
@@ -5984,6 +6111,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "87"
   },
   {
@@ -6030,6 +6158,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "88"
   },
   {
@@ -6075,6 +6204,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "89"
   },
   {
@@ -6120,6 +6250,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "90"
   },
   {
@@ -6166,6 +6297,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "91"
   },
   {
@@ -6212,6 +6344,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "92"
   },
   {
@@ -6258,6 +6391,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "63"
   },
   {
@@ -6304,6 +6438,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "72"
   },
   {
@@ -6350,6 +6485,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "85"
   },
   {
@@ -6396,6 +6532,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "57"
   },
   {
@@ -6442,6 +6579,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "93"
   },
   {
@@ -6488,6 +6626,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "97"
   },
   {
@@ -6533,6 +6672,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "95"
   },
   {
@@ -6578,6 +6718,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "96"
   },
   {
@@ -6623,6 +6764,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "98"
   },
   {
@@ -6668,6 +6810,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "99"
   },
   {
@@ -6713,6 +6856,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "100"
   },
   {
@@ -6758,6 +6902,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "101"
   },
   {
@@ -6803,6 +6948,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "102"
   },
   {
@@ -6848,6 +6994,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "103"
   },
   {
@@ -6909,6 +7056,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "104"
   },
   {
@@ -6954,6 +7102,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "105"
   },
   {
@@ -7007,6 +7156,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "106"
   },
   {
@@ -7052,6 +7202,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "108"
   },
   {
@@ -7097,6 +7248,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "109"
   },
   {
@@ -7142,6 +7294,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "110"
   },
   {
@@ -7187,6 +7340,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "111"
   },
   {
@@ -7232,6 +7386,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "112"
   },
   {
@@ -7277,6 +7432,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "113"
   },
   {
@@ -7322,6 +7478,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "114"
   },
   {
@@ -7367,6 +7524,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "115"
   },
   {
@@ -7412,6 +7570,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "116"
   },
   {
@@ -7457,6 +7616,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "117"
   },
   {
@@ -7502,6 +7662,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "119"
   },
   {
@@ -7547,6 +7708,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "120"
   },
   {
@@ -7592,6 +7754,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "123"
   },
   {
@@ -7637,6 +7800,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "126"
   },
   {
@@ -7682,6 +7846,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "127"
   },
   {
@@ -7728,6 +7893,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "128"
   },
   {
@@ -7774,6 +7940,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "107"
   },
   {
@@ -7820,6 +7987,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "124"
   },
   {
@@ -7866,6 +8034,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "125"
   },
   {
@@ -7912,6 +8081,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "121"
   },
   {
@@ -7958,6 +8128,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "122"
   },
   {
@@ -8004,6 +8175,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "130"
   },
   {
@@ -8050,6 +8222,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "131"
   },
   {
@@ -8096,6 +8269,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "132"
   },
   {
@@ -8142,6 +8316,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "133"
   },
   {
@@ -8188,6 +8363,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "134"
   },
   {
@@ -8238,6 +8414,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "135"
   },
   {
@@ -8283,6 +8460,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "136"
   },
   {
@@ -8329,6 +8507,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "137"
   },
   {
@@ -8374,6 +8553,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "138"
   },
   {
@@ -8419,6 +8599,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "139"
   },
   {
@@ -8465,6 +8646,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "142"
   },
   {
@@ -8523,6 +8705,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "144"
   },
   {
@@ -8573,6 +8756,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "145"
   },
   {
@@ -8618,6 +8802,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "146"
   },
   {
@@ -8664,6 +8849,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "147"
   },
   {
@@ -8710,6 +8896,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "148"
   },
   {
@@ -8756,6 +8943,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "149"
   },
   {
@@ -8801,6 +8989,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "151"
   },
   {
@@ -8846,6 +9035,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "152"
   },
   {
@@ -8896,6 +9086,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "153"
   },
   {
@@ -8946,6 +9137,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "154"
   },
   {
@@ -8991,6 +9183,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "155"
   },
   {
@@ -9037,6 +9230,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "156"
   },
   {
@@ -9083,6 +9277,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "161"
   },
   {
@@ -9128,6 +9323,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "162"
   },
   {
@@ -9173,6 +9369,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "163"
   },
   {
@@ -9218,6 +9415,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "164"
   },
   {
@@ -9263,6 +9461,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "165"
   },
   {
@@ -9309,6 +9508,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "158"
   },
   {
@@ -9355,6 +9555,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "159"
   },
   {
@@ -9401,6 +9602,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "140"
   },
   {
@@ -9447,6 +9649,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "150"
   },
   {
@@ -9492,6 +9695,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "157"
   },
   {
@@ -9538,6 +9742,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "166"
   },
   {
@@ -9584,6 +9789,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "167"
   },
   {
@@ -9629,6 +9835,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "168"
   },
   {
@@ -9674,6 +9881,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "169"
   },
   {
@@ -9719,6 +9927,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "170"
   },
   {
@@ -9764,6 +9973,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "171"
   },
   {
@@ -9810,6 +10020,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "172"
   },
   {
@@ -9856,6 +10067,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "173"
   },
   {
@@ -9901,6 +10113,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "174"
   },
   {
@@ -9947,6 +10160,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "175"
   },
   {
@@ -9992,6 +10206,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "176"
   },
   {
@@ -10038,6 +10253,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "177"
   },
   {
@@ -10083,6 +10299,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "178"
   },
   {
@@ -10128,6 +10345,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "179"
   },
   {
@@ -10173,6 +10391,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "180"
   },
   {
@@ -10219,6 +10438,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "181"
   },
   {
@@ -10265,6 +10485,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "182"
   },
   {
@@ -10310,6 +10531,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "183"
   },
   {
@@ -10355,6 +10577,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "184"
   },
   {
@@ -10409,6 +10632,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "185"
   },
   {
@@ -10458,6 +10682,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "186"
   },
   {
@@ -10503,6 +10728,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "189"
   },
   {
@@ -10548,6 +10774,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "190"
   },
   {
@@ -10594,6 +10821,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "191"
   },
   {
@@ -10640,6 +10868,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "192"
   },
   {
@@ -10685,6 +10914,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "193"
   },
   {
@@ -10730,6 +10960,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "194"
   },
   {
@@ -10775,6 +11006,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "195"
   },
   {
@@ -10821,6 +11053,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "196"
   },
   {
@@ -10867,6 +11100,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "197"
   },
   {
@@ -10912,6 +11146,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "198"
   },
   {
@@ -10957,6 +11192,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "199"
   },
   {
@@ -11003,6 +11239,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "200"
   },
   {
@@ -11049,6 +11286,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "201"
   },
   {
@@ -11095,6 +11333,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "202"
   },
   {
@@ -11141,6 +11380,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "203"
   },
   {
@@ -11186,6 +11426,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "205"
   },
   {
@@ -11231,6 +11472,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "206"
   },
   {
@@ -11277,6 +11519,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "209"
   },
   {
@@ -11323,6 +11566,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "210"
   },
   {
@@ -11369,6 +11613,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "211"
   },
   {
@@ -11415,6 +11660,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "226"
   },
   {
@@ -11460,6 +11706,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "213"
   },
   {
@@ -11505,6 +11752,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "214"
   },
   {
@@ -11551,6 +11799,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "215"
   },
   {
@@ -11597,6 +11846,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "216"
   },
   {
@@ -11643,6 +11893,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "217"
   },
   {
@@ -11689,6 +11940,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "218"
   },
   {
@@ -11735,6 +11987,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "219"
   },
   {
@@ -11781,6 +12034,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "220"
   },
   {
@@ -11827,6 +12081,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "221"
   },
   {
@@ -11877,6 +12132,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "222"
   },
   {
@@ -11930,6 +12186,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "223"
   },
   {
@@ -11991,6 +12248,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "224"
   },
   {
@@ -12040,6 +12298,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "225"
   },
   {
@@ -12094,6 +12353,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "230"
   },
   {
@@ -12140,6 +12400,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "231"
   },
   {
@@ -12194,6 +12455,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "232"
   },
   {
@@ -12248,6 +12510,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "233"
   },
   {
@@ -12302,6 +12565,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "234"
   },
   {
@@ -12348,6 +12612,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "235"
   },
   {
@@ -12394,6 +12659,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "236"
   },
   {
@@ -12439,6 +12705,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "237"
   },
   {
@@ -12485,6 +12752,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "204"
   },
   {
@@ -12530,6 +12798,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "207"
   },
   {
@@ -12575,6 +12844,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "208"
   },
   {
@@ -12621,6 +12891,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "238"
   },
   {
@@ -12667,6 +12938,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "239"
   },
   {
@@ -12713,6 +12985,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "240"
   },
   {
@@ -12759,6 +13032,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "241"
   },
   {
@@ -12805,6 +13079,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "242"
   },
   {
@@ -12851,6 +13126,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "243"
   },
   {
@@ -12897,6 +13173,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "244"
   },
   {
@@ -12943,6 +13220,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "245"
   },
   {
@@ -12989,6 +13267,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "246"
   },
   {
@@ -13034,6 +13313,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "247"
   },
   {
@@ -13079,6 +13359,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "248"
   },
   {
@@ -13124,6 +13405,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "249"
   },
   {
@@ -13169,6 +13451,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "250"
   },
   {
@@ -13214,6 +13497,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "251"
   },
   {
@@ -13260,6 +13544,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "252"
   },
   {
@@ -13306,6 +13591,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "253"
   },
   {
@@ -13364,6 +13650,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "254"
   },
   {
@@ -13414,6 +13701,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "255"
   },
   {
@@ -13464,6 +13752,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "256"
   },
   {
@@ -13510,6 +13799,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "257"
   },
   {
@@ -13556,6 +13846,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "258"
   },
   {
@@ -13601,6 +13892,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "259"
   },
   {
@@ -13647,6 +13939,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "260"
   },
   {
@@ -13693,6 +13986,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "261"
   },
   {
@@ -13739,6 +14033,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "262"
   },
   {
@@ -13785,6 +14080,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "263"
   },
   {
@@ -13831,6 +14127,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "264"
   },
   {
@@ -13877,6 +14174,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "265"
   },
   {
@@ -13923,6 +14221,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "266"
   },
   {
@@ -13969,6 +14268,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "267"
   },
   {
@@ -14015,6 +14315,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "268"
   },
   {
@@ -14061,6 +14362,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "269"
   },
   {
@@ -14107,6 +14409,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "270"
   },
   {
@@ -14153,6 +14456,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "271"
   },
   {
@@ -14206,6 +14510,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "272"
   },
   {
@@ -14252,6 +14557,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "273"
   },
   {
@@ -14298,6 +14604,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "274"
   },
   {
@@ -14343,6 +14650,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "275"
   },
   {
@@ -14389,6 +14697,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "276"
   },
   {
@@ -14435,6 +14744,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "277"
   },
   {
@@ -14481,6 +14791,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "278"
   },
   {
@@ -14527,6 +14838,7 @@
     ],
     "static_data_updated_at": "<now>",
     "tags": [],
+    "type": "ON_STREET",
     "uid": "279"
   }
 ]
