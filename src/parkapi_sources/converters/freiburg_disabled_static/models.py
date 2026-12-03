@@ -16,7 +16,7 @@ from parkapi_sources.models import (
     ParkingSpotRestrictionInput,
     StaticParkingSpotInput,
 )
-from parkapi_sources.models.enums import ParkingAudience, PurposeType
+from parkapi_sources.models.enums import ParkingAudience, ParkingSpotType, PurposeType
 from parkapi_sources.util import round_7d
 from parkapi_sources.validators import GeoJSONGeometryValidator
 
@@ -53,4 +53,5 @@ class FreiburgDisabledStaticFeatureInput(GeojsonBaseFeatureInput):
             geojson=self.geometry,
             restrictions=[ParkingSpotRestrictionInput(type=ParkingAudience.DISABLED)],
             purpose=PurposeType.CAR,
+            type=ParkingSpotType.ON_STREET,
         )
