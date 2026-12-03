@@ -1,0 +1,234 @@
+[
+  {
+    "realtime_capacity": 4,
+    "realtime_data_updated_at": "2026-11-27T11:59:46Z",
+    "realtime_free_capacity": 0,
+    "realtime_opening_status": "OPEN",
+    "restrictions": [],
+    "uid": "ZGViMDhkN2MtMWE1MS0xMWVmLTlmMjItNDIwMTBhYTQwMDQz"
+  },
+  {
+    "realtime_capacity": 205,
+    "realtime_data_updated_at": "2026-11-27T11:56:25Z",
+    "realtime_free_capacity": 41,
+    "realtime_opening_status": "OPEN",
+    "restrictions": [],
+    "uid": "PF_SB8471.8371.099025"
+  },
+  {
+    "realtime_capacity": 328,
+    "realtime_data_updated_at": "2026-11-27T11:56:55Z",
+    "realtime_free_capacity": 44,
+    "realtime_opening_status": "OPEN",
+    "restrictions": [],
+    "uid": "PF_SB1257.7059.099025"
+  },
+  {
+    "realtime_capacity": 321,
+    "realtime_data_updated_at": "2026-11-27T11:56:55Z",
+    "realtime_free_capacity": 22,
+    "realtime_opening_status": "OPEN",
+    "restrictions": [],
+    "uid": "PF_SB1226.7058.099025"
+  },
+  {
+    "realtime_capacity": 865,
+    "realtime_data_updated_at": "2026-11-27T11:56:55Z",
+    "realtime_free_capacity": 235,
+    "realtime_opening_status": "OPEN",
+    "restrictions": [],
+    "uid": "PF_SB4627.7577.099025"
+  },
+  {
+    "realtime_capacity": 200,
+    "realtime_data_updated_at": "2026-11-27T11:56:55Z",
+    "realtime_free_capacity": 17,
+    "realtime_opening_status": "CLOSED",
+    "restrictions": [],
+    "uid": "PF_SB1259.7066.099025"
+  },
+  {
+    "realtime_capacity": 2,
+    "realtime_data_updated_at": "2026-11-27T11:57:46Z",
+    "realtime_free_capacity": 0,
+    "realtime_opening_status": "OPEN",
+    "restrictions": [],
+    "uid": "ZW06ZWM0ZTlmNzc2NzZiMmFiMmNkZDVkODllZjI4N2I5NTk"
+  },
+  {
+    "realtime_capacity": 464,
+    "realtime_data_updated_at": "2026-11-27T11:56:55Z",
+    "realtime_free_capacity": 147,
+    "realtime_opening_status": "OPEN",
+    "restrictions": [],
+    "uid": "PF_SB1225.7057.099025"
+  },
+  {
+    "realtime_capacity": 3,
+    "realtime_data_updated_at": "2026-11-27T11:59:45Z",
+    "realtime_free_capacity": 1,
+    "realtime_opening_status": "OPEN",
+    "restrictions": [],
+    "uid": "ZW06OGIxNDhhYTJjNWJkOWYyZDYwZGJjMDE2ODFlNDYyZTk"
+  },
+  {
+    "realtime_capacity": 954,
+    "realtime_data_updated_at": "2026-11-27T11:56:55Z",
+    "realtime_free_capacity": 47,
+    "realtime_opening_status": "OPEN",
+    "restrictions": [],
+    "uid": "PF_SB1272.7068.099025"
+  },
+  {
+    "realtime_capacity": 3,
+    "realtime_data_updated_at": "2026-11-27T11:57:46Z",
+    "realtime_free_capacity": 1,
+    "realtime_opening_status": "OPEN",
+    "restrictions": [],
+    "uid": "ZW06YjgxZWYxMDNkMGFjODRmZTMwYzhlYzU2YTAxMzFkN2Y"
+  },
+  {
+    "realtime_capacity": 2,
+    "realtime_data_updated_at": "2026-11-27T11:57:46Z",
+    "realtime_free_capacity": 1,
+    "realtime_opening_status": "OPEN",
+    "restrictions": [],
+    "uid": "ZW06M2U4YzkzODk2ZDA5NmFlNGM4ZWQ1ZGFiMzcyYTQyYTE"
+  },
+  {
+    "realtime_capacity": 192,
+    "realtime_data_updated_at": "2026-11-27T11:56:25Z",
+    "realtime_free_capacity": 52,
+    "realtime_opening_status": "OPEN",
+    "restrictions": [],
+    "uid": "PF_SB3208.3207.049247"
+  },
+  {
+    "realtime_capacity": 120,
+    "realtime_data_updated_at": "2026-11-27T11:56:25Z",
+    "realtime_free_capacity": 36,
+    "realtime_opening_status": "OPEN",
+    "restrictions": [],
+    "uid": "PF_SB3284.3207.049247"
+  },
+  {
+    "realtime_capacity": 1,
+    "realtime_data_updated_at": "2026-11-27T11:57:46Z",
+    "realtime_free_capacity": 0,
+    "realtime_opening_status": "OPEN",
+    "restrictions": [],
+    "uid": "YzdkOWRhZDYtZGI0NS0xMWVlLWFjYzItNDIwMTBhYTQwMDQz"
+  },
+  {
+    "realtime_capacity": 3,
+    "realtime_data_updated_at": "2026-11-27T11:57:46Z",
+    "realtime_free_capacity": 2,
+    "realtime_opening_status": "OPEN",
+    "restrictions": [],
+    "uid": "ZW06ZDAxZjdiMTNhYmUxN2RiNDE4N2VlZjE1YTY0ZTI0MWM"
+  },
+  {
+    "realtime_capacity": 2,
+    "realtime_data_updated_at": "2026-11-27T11:57:46Z",
+    "realtime_free_capacity": 1,
+    "realtime_opening_status": "OPEN",
+    "restrictions": [],
+    "uid": "NmQ3M2IzMDYtODczZC0xMWVmLThiZWItNDIwMTBhYTQwMDQz"
+  },
+  {
+    "realtime_capacity": 2,
+    "realtime_data_updated_at": "2026-11-27T11:57:46Z",
+    "realtime_free_capacity": 1,
+    "realtime_opening_status": "OPEN",
+    "restrictions": [],
+    "uid": "Y2M1MzFlODQtZDFiNS0xMWYwLWE5ZDAtNDIwMTBhYTQwMDQz"
+  },
+  {
+    "realtime_capacity": 4,
+    "realtime_data_updated_at": "2026-11-27T11:57:46Z",
+    "realtime_free_capacity": 3,
+    "realtime_opening_status": "OPEN",
+    "restrictions": [],
+    "uid": "ZTM3MDdkNDYtZTZjYS0xMWVlLTlkMTgtNDIwMTBhYTQwMDQz"
+  },
+  {
+    "realtime_capacity": 8,
+    "realtime_data_updated_at": "2026-11-27T11:57:46Z",
+    "realtime_free_capacity": 6,
+    "realtime_opening_status": "OPEN",
+    "restrictions": [],
+    "uid": "ZTI4MzE1NWUtOTMwNi0xMWVmLWE5ZGQtNDIwMTBhYTQwMDQz"
+  },
+  {
+    "realtime_capacity": 2,
+    "realtime_data_updated_at": "2026-11-27T11:57:46Z",
+    "realtime_free_capacity": 1,
+    "realtime_opening_status": "OPEN",
+    "restrictions": [],
+    "uid": "ZTY1M2E0MWMtZGIyMy0xMWYwLWI5NzctNDIwMTBhYTQwMDQz"
+  },
+  {
+    "realtime_capacity": 240,
+    "realtime_data_updated_at": "2026-11-27T11:59:10Z",
+    "realtime_free_capacity": 4,
+    "realtime_opening_status": "OPEN",
+    "restrictions": [],
+    "uid": "P_06"
+  },
+  {
+    "realtime_capacity": 270,
+    "realtime_data_updated_at": "2026-11-26T00:53:27Z",
+    "realtime_free_capacity": 268,
+    "realtime_opening_status": "UNKNOWN",
+    "restrictions": [],
+    "uid": "P_05"
+  },
+  {
+    "realtime_capacity": 50,
+    "realtime_data_updated_at": "2026-11-26T00:53:27Z",
+    "realtime_free_capacity": 43,
+    "realtime_opening_status": "UNKNOWN",
+    "restrictions": [],
+    "uid": "P_07"
+  },
+  {
+    "realtime_capacity": 77,
+    "realtime_data_updated_at": "2026-11-27T11:59:10Z",
+    "realtime_free_capacity": 11,
+    "realtime_opening_status": "OPEN",
+    "restrictions": [],
+    "uid": "P_02"
+  },
+  {
+    "realtime_capacity": 50,
+    "realtime_data_updated_at": "2026-11-27T11:59:10Z",
+    "realtime_free_capacity": 18,
+    "realtime_opening_status": "OPEN",
+    "restrictions": [],
+    "uid": "P_01"
+  },
+  {
+    "realtime_capacity": 56,
+    "realtime_data_updated_at": "2026-11-27T11:59:10Z",
+    "realtime_free_capacity": 18,
+    "realtime_opening_status": "OPEN",
+    "restrictions": [],
+    "uid": "P_04"
+  },
+  {
+    "realtime_capacity": 101,
+    "realtime_data_updated_at": "2026-11-27T11:59:10Z",
+    "realtime_free_capacity": 31,
+    "realtime_opening_status": "OPEN",
+    "restrictions": [],
+    "uid": "P_03"
+  },
+  {
+    "realtime_capacity": 0,
+    "realtime_data_updated_at": "2026-11-26T00:53:27Z",
+    "realtime_free_capacity": 0,
+    "realtime_opening_status": "UNKNOWN",
+    "restrictions": [],
+    "uid": "PH_09"
+  }
+]

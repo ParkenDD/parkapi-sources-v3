@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<d2LogicalModel xmlns="http://datex2.eu/schema/2/2_0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" modelBaseVersion="2" xsi:schemaLocation="http://datex2.eu/schema/2/2_0 ITP_Deutschland_ParkingStatus.xsd">
+  <exchange>
+    <supplierIdentification>
+      <country>de</country>
+      <nationalIdentifier>DE-MDM-KRAVAG-TP</nationalIdentifier>
+    </supplierIdentification>
+  </exchange>
+  <payloadPublication xsi:type="GenericPublication" lang="de">
+    <publicationTime>2026-11-28T06:50:02.0</publicationTime>
+    <publicationCreator>
+      <country>de</country>
+      <nationalIdentifier>DE-MDM-KRAVAG-TP</nationalIdentifier>
+    </publicationCreator>
+    <genericPublicationName>ParkingStatusPublication</genericPublicationName>
+    <genericPublicationExtension>
+      <parkingStatusPublication>
+        <parkingTableReference id="73cde10d-c894-4956-b570-538d9ae0f42b" version="3" targetClass="ParkingTable"/>
+        <parkingRecordStatus xsi:type="ParkingSiteStatus">
+          <parkingRecordReference id="1c9ac0159c94d8d0cbedc973445af2da" version="1" targetClass="ParkingRecord"/>
+          <parkingStatusOriginTime>2026-11-28T06:50:02.0</parkingStatusOriginTime>
+          <parkingOccupancy>
+            <parkingNumberOfVacantSpaces>4</parkingNumberOfVacantSpaces>
+            <parkingNumberOfVehicles>0</parkingNumberOfVehicles>
+          </parkingOccupancy>
+          <parkingSiteStatus>spacesAvailable</parkingSiteStatus>
+          <parkingSiteOpeningStatus>open</parkingSiteOpeningStatus>
+        </parkingRecordStatus>
+        <parkingRecordStatus xsi:type="ParkingSiteStatus">
+          <parkingRecordReference id="be83ab3ecd0db773eb2dc1b0a17836a1" version="1" targetClass="ParkingRecord"/>
+          <parkingStatusOriginTime>2026-11-28T06:50:02.0</parkingStatusOriginTime>
+          <parkingOccupancy>
+            <parkingNumberOfVacantSpaces>29</parkingNumberOfVacantSpaces>
+            <parkingNumberOfVehicles>2</parkingNumberOfVehicles>
+          </parkingOccupancy>
+          <parkingSiteStatus>spacesAvailable</parkingSiteStatus>
+          <parkingSiteOpeningStatus>open</parkingSiteOpeningStatus>
+        </parkingRecordStatus>
+      </parkingStatusPublication>
+    </genericPublicationExtension>
+  </payloadPublication>
+</d2LogicalModel>

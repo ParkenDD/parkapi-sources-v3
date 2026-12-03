@@ -29,6 +29,7 @@ class InterUrbanParkingSiteMixin(Datex2StaticMixin, ABC):
                 ('parkingTable', 'parkingRecord'),
                 ('parkingName', 'values'),
                 ('parkingRecord', 'groupOfParkingSpaces'),
+                ('parkingRecord', 'parkingUsageScenario'),
             ],
         )
         return (

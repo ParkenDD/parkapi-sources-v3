@@ -16,8 +16,9 @@ class TruckloungeEcoparkPullConverter(
     ParkingSiteBaseConverter,
 ):
     """
-    The static data has no number of spaces, so no parking site can be imported. Additionally, it is not valid DATEX II:
-    latitude and longitude of the parking location are swapped.
+    The static data has no number of spaces, so no parking site can be imported. Additionally, latitude and longitude of
+    the parking location are swapped. The data is valid against the ITP profile, as both are not covered by the schema.
+    See https://github.com/datex2-tools/datex2-publications-issues/issues/12
     """
 
     config_key = 'TRUCKLOUNGE_ECOPARK'

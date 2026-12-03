@@ -1,0 +1,977 @@
+<?xml version="1.0"?>
+<ns3:d2LogicalModel xmlns:ns3="http://datex2.eu/schema/2/2_0" modelBaseVersion="2">
+  <ns3:exchange>
+    <ns3:supplierIdentification>
+      <ns3:country>de</ns3:country>
+      <ns3:nationalIdentifier>DE-MDM-KIM-Trier</ns3:nationalIdentifier>
+    </ns3:supplierIdentification>
+  </ns3:exchange>
+  <ns3:payloadPublication xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" lang="de" xsi:type="ns3:GenericPublication">
+    <ns3:publicationTime>2026-11-27T12:00:00.134Z</ns3:publicationTime>
+    <ns3:publicationCreator>
+      <ns3:country>de</ns3:country>
+      <ns3:nationalIdentifier>DE-MDM-KIM-Trier</ns3:nationalIdentifier>
+    </ns3:publicationCreator>
+    <ns3:genericPublicationName>ParkingTablePublication</ns3:genericPublicationName>
+    <ns3:genericPublicationExtension>
+      <ns3:parkingTablePublication>
+        <ns3:headerInformation>
+          <ns3:confidentiality>noRestriction</ns3:confidentiality>
+          <ns3:informationStatus>real</ns3:informationStatus>
+        </ns3:headerInformation>
+        <ns3:parkingTable id="f0589f2a-d3f9-4488-b5e2-bc55f4503322" version="849099587">
+          <ns3:parkingTableVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingTableVersionTime>
+          <ns3:parkingRecord id="ZGViMDhkN2MtMWE1MS0xMWVmLTlmMjItNDIwMTBhYTQwMDQz" version="849099587" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">Zuckerbergstra&#xDF;e 31, 54290 Trier, Deutschland</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>4</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.756584</ns3:latitude>
+                  <ns3:longitude>6.63617</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>23:59:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="PF_SB8471.8371.099025" version="849099505" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">DE - SWT TR PlazaCarree (8471)</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>205</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.756996</ns3:latitude>
+                  <ns3:longitude>6.638687</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>00:00:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="PF_SB1257.7059.099025" version="849099505" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">DE - SWT TR Hauptmarkt (1257)</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>328</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.758274</ns3:latitude>
+                  <ns3:longitude>6.6390734</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>00:00:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="PF_SB1226.7058.099025" version="849099505" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">DE - SWT TR Viehmarkt (1226)</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>321</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.752922</ns3:latitude>
+                  <ns3:longitude>6.636944</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>00:00:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="PF_SB4627.7577.099025" version="849099505" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">DE -  SWT TR Ostallee (4627)</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>865</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.75568</ns3:latitude>
+                  <ns3:longitude>6.650261</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>00:00:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="PF_SB1259.7066.099025" version="849099505" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">DE - SWT TR Konstantin (1259)</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>200</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.75426</ns3:latitude>
+                  <ns3:longitude>6.641721</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>00:00:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="ZW06ZWM0ZTlmNzc2NzZiMmFiMmNkZDVkODllZjI4N2I5NTk" version="849099586" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">Zuckerbergstra&#xDF;e 31, 54290 Trier, Deutschland</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>2</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.756516</ns3:latitude>
+                  <ns3:longitude>6.636441</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>23:59:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="PF_SB1225.7057.099025" version="849099505" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">DE - SWT TR Basilika (1225)</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>464</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.75334</ns3:latitude>
+                  <ns3:longitude>6.644741</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>00:00:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="ZW06OGIxNDhhYTJjNWJkOWYyZDYwZGJjMDE2ODFlNDYyZTk" version="849099586" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">Viehmarktplatz 3, 54290 Trier, Deutschland</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>3</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.752506</ns3:latitude>
+                  <ns3:longitude>6.637437</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>23:59:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="PF_SB1272.7068.099025" version="849099505" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">DE - SWT TR City Parkhaus (1272)</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>954</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.756687</ns3:latitude>
+                  <ns3:longitude>6.6366487</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>00:00:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="ZW06YjgxZWYxMDNkMGFjODRmZTMwYzhlYzU2YTAxMzFkN2Y" version="849099586" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">Walramsneustra&#xDF;e 1E, 54290 Trier, Deutschland</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>3</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.758175</ns3:latitude>
+                  <ns3:longitude>6.639358</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>23:59:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="ZW06M2U4YzkzODk2ZDA5NmFlNGM4ZWQ1ZGFiMzcyYTQyYTE" version="849099586" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">Konstantinstra&#xDF;e 7, 54290 Trier, Deutschland</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>2</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.75435</ns3:latitude>
+                  <ns3:longitude>6.641343</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>23:59:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="PF_SB3208.3207.049247" version="849099505" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">DE - Trier - Kaufhof - Obergeschoss</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>192</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point"/>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>00:00:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="PF_SB3284.3207.049247" version="849099505" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">DE - Trier - Kaufhof - Untergeschoss</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>120</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.75894</ns3:latitude>
+                  <ns3:longitude>6.642601</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>00:00:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="YzdkOWRhZDYtZGI0NS0xMWVlLWFjYzItNDIwMTBhYTQwMDQz" version="849099586" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">Ostallee 7, 54290 Trier, Deutschland</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>1</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.7558</ns3:latitude>
+                  <ns3:longitude>6.649165</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>08:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>17:00:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="ZW06ZDAxZjdiMTNhYmUxN2RiNDE4N2VlZjE1YTY0ZTI0MWM" version="849099586" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">Mustorstra&#xDF;e 10, 54290 Trier, Deutschland</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>3</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.753357</ns3:latitude>
+                  <ns3:longitude>6.644508</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>23:59:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="NmQ3M2IzMDYtODczZC0xMWVmLThiZWItNDIwMTBhYTQwMDQz" version="849099586" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">Kohlenstra&#xDF;e 60, 54296 Trier, Deutschland</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>2</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.740944</ns3:latitude>
+                  <ns3:longitude>6.694561</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>23:59:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="Y2M1MzFlODQtZDFiNS0xMWYwLWE5ZDAtNDIwMTBhYTQwMDQz" version="849099586" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">Franz-Georg-Stra&#xDF;e 50, 54292 Trier, Deutschland</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>2</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.76426</ns3:latitude>
+                  <ns3:longitude>6.658214</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>23:59:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="ZTM3MDdkNDYtZTZjYS0xMWVlLTlkMTgtNDIwMTBhYTQwMDQz" version="849099586" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">Am Gillenbach, 54293 Trier, Deutschland</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>4</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.76753</ns3:latitude>
+                  <ns3:longitude>6.624337</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>23:59:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="ZTI4MzE1NWUtOTMwNi0xMWVmLWE5ZGQtNDIwMTBhYTQwMDQz" version="849099586" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">Ruwerer Stra&#xDF;e 21, 54292 Trier, Deutschland</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>8</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.775135</ns3:latitude>
+                  <ns3:longitude>6.689215</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>23:59:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="ZTY1M2E0MWMtZGIyMy0xMWYwLWI5NzctNDIwMTBhYTQwMDQz" version="849099586" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">Castelnauplatz 6, 54294 Trier, Deutschland</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>2</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.726433</ns3:latitude>
+                  <ns3:longitude>6.633628</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>23:59:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="P_06" version="849099580" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">Sirzenich</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>240</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.773075</ns3:latitude>
+                  <ns3:longitude>6.59584</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>00:00:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="P_05" version="848973252" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">Arena Globus</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>270</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.771873</ns3:latitude>
+                  <ns3:longitude>6.661892</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>00:00:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="P_07" version="848973252" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">St. Matthias-Kirche</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>50</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.738716</ns3:latitude>
+                  <ns3:longitude>6.6303654</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>00:00:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="P_02" version="849099580" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">Langstra&#xDF;e</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>77</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.76015</ns3:latitude>
+                  <ns3:longitude>6.63596</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>00:00:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="P_01" version="849099580" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">Irminenfreihof</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>50</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.758667</ns3:latitude>
+                  <ns3:longitude>6.6327124</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>00:00:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="P_04" version="849099580" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">Maarstra&#xDF;e</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>56</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.762</ns3:latitude>
+                  <ns3:longitude>6.6454983</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>00:00:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="P_03" version="849099580" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">Schie&#xDF;graben</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingNumberOfSpaces>101</ns3:parkingNumberOfSpaces>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.760113</ns3:latitude>
+                  <ns3:longitude>6.6344585</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>00:00:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+          <ns3:parkingRecord id="PH_09" version="848973252" xsi:type="ns3:UrbanParkingSite">
+            <ns3:parkingName>
+              <ns3:values>
+                <ns3:value lang="de">Porta Nigra</ns3:value>
+              </ns3:values>
+            </ns3:parkingName>
+            <ns3:parkingRecordVersionTime>2026-11-27T12:00:00.122Z</ns3:parkingRecordVersionTime>
+            <ns3:parkingLocation xsi:type="ns3:Point">
+              <ns3:pointByCoordinates>
+                <ns3:pointCoordinates>
+                  <ns3:latitude>49.76021</ns3:latitude>
+                  <ns3:longitude>6.644404</ns3:longitude>
+                </ns3:pointCoordinates>
+              </ns3:pointByCoordinates>
+            </ns3:parkingLocation>
+            <ns3:parkingLayout>multiStorey</ns3:parkingLayout>
+            <ns3:openingTimes>
+              <ns3:validity>
+                <ns3:validityStatus>definedByValidityTimeSpec</ns3:validityStatus>
+                <ns3:validityTimeSpecification>
+                  <ns3:overallStartTime>2026-01-01T00:00:00</ns3:overallStartTime>
+                  <ns3:validPeriod>
+                    <ns3:recurringTimePeriodOfDay xsi:type="ns3:TimePeriodByHour">
+                      <ns3:startTimeOfPeriod>00:00:00</ns3:startTimeOfPeriod>
+                      <ns3:endTimeOfPeriod>00:00:00</ns3:endTimeOfPeriod>
+                    </ns3:recurringTimePeriodOfDay>
+                  </ns3:validPeriod>
+                </ns3:validityTimeSpecification>
+              </ns3:validity>
+            </ns3:openingTimes>
+            <ns3:urbanParkingSiteType>offStreetParking</ns3:urbanParkingSiteType>
+          </ns3:parkingRecord>
+        </ns3:parkingTable>
+      </ns3:parkingTablePublication>
+    </ns3:genericPublicationExtension>
+  </ns3:payloadPublication>
+</ns3:d2LogicalModel>

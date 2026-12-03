@@ -6,7 +6,7 @@
         </ns:supplierIdentification>
       </ns:exchange>
       <ns:payloadPublication lang="de" xsi:type="ns:GenericPublication">
-        <ns:publicationTime>2026-10-25T09:27:57.8287537+01:00</ns:publicationTime>
+        <ns:publicationTime>2026-11-28T08:21:07.2554528+01:00</ns:publicationTime>
         <ns:publicationCreator>
           <ns:country>de</ns:country>
           <ns:nationalIdentifier>Zippel Logistik GmbH</ns:nationalIdentifier>
@@ -17,9 +17,9 @@
             <ns:parkingTableReference id="DE000000-1000-0000-0000-0322313000000" targetClass="ParkingTable" version="1"/>
             <ns:parkingRecordStatus xsi:type="ns:ParkingSiteStatus">
               <ns:parkingRecordReference id="DE000000-2000-0000-0000-0322313000000" targetClass="ParkingRecord" version="1"/>
-              <ns:parkingStatusOriginTime>2026-10-25T09:27:57.8287537+01:00</ns:parkingStatusOriginTime>
+              <ns:parkingStatusOriginTime>2026-11-28T08:21:07.2554528+01:00</ns:parkingStatusOriginTime>
               <ns:parkingOccupancy>
-                <ns:parkingNumberOfVacantSpaces>0</ns:parkingNumberOfVacantSpaces>
+                <ns:parkingNumberOfVacantSpaces>42</ns:parkingNumberOfVacantSpaces>
               </ns:parkingOccupancy>
               <ns:parkingSiteStatus>unknown</ns:parkingSiteStatus>
               <ns:parkingSiteOpeningStatus>statusUnknown</ns:parkingSiteOpeningStatus>

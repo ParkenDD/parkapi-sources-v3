@@ -16,8 +16,9 @@ class BoschThiersheimPullConverter(
     ParkingSiteBaseConverter,
 ):
     """
-    The static data is not valid DATEX II: the parking location has the coordinates 0 / 0, so no parking site can be
-    imported.
+    The static data is valid against its ITP profile, but not usable: the parking location has the coordinates 0 / 0, so
+    no parking site can be imported. Additionally, the access coordinates are not in decimal degrees, street and house
+    number are swapped, and the realtime status is always unknown. See https://github.com/datex2-tools/datex2-publications-issues/issues/7
     """
 
     config_key = 'BOSCH_THIERSHEIM'
@@ -40,7 +41,8 @@ class BoschSecureTruckParkingPullConverter(
     ParkingSiteBaseConverter,
 ):
     """
-    The static data is not valid DATEX II: latitude and longitude of the parking locations are swapped.
+    The static data is valid against its ITP profile, but not usable: latitude and longitude of the parking locations are
+    swapped. Additionally, the realtime data declares the ITP table profile instead of the status profile. See https://github.com/datex2-tools/datex2-publications-issues/issues/1
     """
 
     config_key = 'BOSCH_SECURE_TRUCK_PARKING'
