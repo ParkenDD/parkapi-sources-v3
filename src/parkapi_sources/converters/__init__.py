@@ -82,6 +82,7 @@ from .koeln import KoelnPullConverter
 from .konstanz import KonstanzPullConverter
 from .konstanz_bike import KonstanzBikePullConverter
 from .konstanz_disabled import KonstanzDisabledPullConverter
+from .kravag import KravagPullConverter
 from .ladenburg_parkraumcheck import LadenburgParkraumcheckPushConverter
 from .lbv_sh import LbvShPullConverter
 from .magdeburg import MagdeburgPullConverter
@@ -109,6 +110,7 @@ from .reutlingen_bike import ReutlingenBikePushConverter
 from .reutlingen_disabled import ReutlingenDisabledPushConverter
 from .stuttgart import StuttgartPushConverter
 from .toll_collect import TollCollectPullConverter
+from .trier import TrierPullConverter
 from .trucklounge_ecopark import TruckloungeEcoparkPullConverter
 from .ulm import UlmPullConverter
 from .ulm_sensors import UlmSensorsPullConverter

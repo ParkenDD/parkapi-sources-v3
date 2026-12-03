@@ -1,0 +1,16 @@
+[
+  {
+    "realtime_data_updated_at": "2026-11-28T05:50:02Z",
+    "realtime_free_capacity": 4,
+    "realtime_opening_status": "OPEN",
+    "restrictions": [],
+    "uid": "1c9ac0159c94d8d0cbedc973445af2da"
+  },
+  {
+    "realtime_data_updated_at": "2026-11-28T05:50:02Z",
+    "realtime_free_capacity": 29,
+    "realtime_opening_status": "OPEN",
+    "restrictions": [],
+    "uid": "be83ab3ecd0db773eb2dc1b0a17836a1"
+  }
+]

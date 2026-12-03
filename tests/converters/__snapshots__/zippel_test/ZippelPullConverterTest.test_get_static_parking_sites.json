@@ -1,1 +1,28 @@
-[]
+[
+  {
+    "address": "298 Wendenstraße, 20637 Hamburg",
+    "capacity": 42,
+    "external_identifiers": [],
+    "has_realtime_data": true,
+    "lat": "54.01888",
+    "lon": "12.2165",
+    "name": "P & R Spedition Zippel",
+    "operator_name": "2.Mecklenb. Grundst. eGbr",
+    "park_and_ride_type": [],
+    "purpose": "CAR",
+    "restrictions": [
+      {
+        "capacity": 42,
+        "hours": null,
+        "max_stay": null,
+        "realtime_capacity": null,
+        "realtime_free_capacity": null,
+        "type": "TRUCK"
+      }
+    ],
+    "static_data_updated_at": "2026-11-28T07:11:06Z",
+    "tags": [],
+    "type": "OFF_STREET_PARKING_GROUND",
+    "uid": "DE000000-2000-0000-0000-0322313000000"
+  }
+]

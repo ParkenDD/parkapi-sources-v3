@@ -3,9 +3,10 @@ Copyright 2025 binary butterfly GmbH
 Use of this source code is governed by an MIT-style license that can be found in the LICENSE.txt.
 """
 
-from datetime import datetime
+from datetime import datetime, timezone
 from decimal import Decimal
 from enum import Enum
+from zoneinfo import ZoneInfo
 
 from validataclass.dataclasses import Default, validataclass
 from validataclass.exceptions import DataclassPostValidationError, RequiredValueError
@@ -138,6 +139,17 @@ class GroupOfParkingSpaces:
 
 
 @validataclass
+class ParkingUsageScenario:
+    # Just truckParking is used, so other values of ParkingUsageScenarioEnum are kept as string
+    parkingUsageScenario: str = StringValidator()
+
+
+@validataclass
+class IndexedParkingUsageScenario:
+    parkingUsageScenario: ParkingUsageScenario = DataclassValidator(ParkingUsageScenario)
+
+
+@validataclass
 class InterUrbanParkingSite:
     id: str = StringValidator()
     parkingLocation: ParkingLocation = DataclassValidator(ParkingLocation)
@@ -147,7 +159,16 @@ class InterUrbanParkingSite:
         ListValidator(DataclassValidator(GroupOfParkingSpaces)),
         Default([]),
     )
-    parkingRecordVersionTime: datetime = DateTimeValidator(discard_milliseconds=True)
+    parkingUsageScenario: list[IndexedParkingUsageScenario] = (
+        ListValidator(DataclassValidator(IndexedParkingUsageScenario)),
+        Default([]),
+    )
+    # Timestamps without timezone are valid DATEX II and treated as local time
+    parkingRecordVersionTime: datetime = DateTimeValidator(
+        local_timezone=ZoneInfo('Europe/Berlin'),
+        target_timezone=timezone.utc,
+        discard_milliseconds=True,
+    )
     interUrbanParkingSiteLocation: InterUrbanParkingSiteLocation | None = (
         EnumValidator(InterUrbanParkingSiteLocation),
         Default(None),
@@ -232,9 +253,18 @@ class InterUrbanParkingSite:
             for group in self.groupOfParkingSpaces
             if group.parkingSpaceBasics.is_lorry_group()
         )
-        if lorry_capacity == 0:
-            return []
-        return [ParkingSiteRestrictionInput(type=ParkingAudience.TRUCK, capacity=lorry_capacity)]
+        if lorry_capacity > 0:
+            return [ParkingSiteRestrictionInput(type=ParkingAudience.TRUCK, capacity=lorry_capacity)]
+        # Without lorry groups, a truck parking scenario applies to the whole parking site
+        if self.is_truck_parking():
+            return [ParkingSiteRestrictionInput(type=ParkingAudience.TRUCK, capacity=self.capacity)]
+        return []
+
+    def is_truck_parking(self) -> bool:
+        return any(
+            scenario.parkingUsageScenario.parkingUsageScenario == 'truckParking'
+            for scenario in self.parkingUsageScenario
+        )
 
     def _get_operator_name(self) -> str | None:
         if self.operator is None or self.operator.contactOrganisationName is None:

@@ -16,9 +16,9 @@ class ZippelPullConverter(
     ParkingSiteBaseConverter,
 ):
     """
-    The static data is valid against its ITP profile, but not usable: the parking location has the coordinates 0 / 0, so
-    no parking site can be imported. Additionally, the access coordinates are not in decimal degrees, street and house
-    number are swapped, and the realtime status is always unknown. See https://github.com/datex2-tools/datex2-publications-issues/issues/8
+    The data is valid against its ITP profile, but partly implausible: the address is in Hamburg instead of Dummerstorf
+    and has street and house number swapped, the access coordinates are not in decimal degrees, and the realtime status
+    is always unknown. See https://github.com/datex2-tools/datex2-publications-issues/issues/8
     """
 
     config_key = 'ZIPPEL'

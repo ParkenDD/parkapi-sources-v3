@@ -1,0 +1,52 @@
+[
+  {
+    "address": "Bergpflege 47, 56070 Koblenz",
+    "capacity": 4,
+    "external_identifiers": [],
+    "has_realtime_data": true,
+    "lat": "50.39687075785",
+    "lon": "7.5747548243019",
+    "name": "KRAVAG TP - Hartmann",
+    "park_and_ride_type": [],
+    "purpose": "CAR",
+    "restrictions": [
+      {
+        "capacity": 4,
+        "hours": null,
+        "max_stay": null,
+        "realtime_capacity": null,
+        "realtime_free_capacity": null,
+        "type": "TRUCK"
+      }
+    ],
+    "static_data_updated_at": "2025-04-04T13:56:07Z",
+    "tags": [],
+    "type": "OFF_STREET_PARKING_GROUND",
+    "uid": "1c9ac0159c94d8d0cbedc973445af2da"
+  },
+  {
+    "address": "In d. Bruchwies 4, 66663 Merzig",
+    "capacity": 31,
+    "external_identifiers": [],
+    "has_realtime_data": true,
+    "lat": "49.468134",
+    "lon": "6.610913",
+    "name": "KRAVAG TP - Stutz Logistik GmbH",
+    "park_and_ride_type": [],
+    "purpose": "CAR",
+    "restrictions": [
+      {
+        "capacity": 31,
+        "hours": null,
+        "max_stay": null,
+        "realtime_capacity": null,
+        "realtime_free_capacity": null,
+        "type": "TRUCK"
+      }
+    ],
+    "static_data_updated_at": "2025-04-04T13:56:09Z",
+    "tags": [],
+    "type": "OFF_STREET_PARKING_GROUND",
+    "uid": "be83ab3ecd0db773eb2dc1b0a17836a1"
+  }
+]
