@@ -7,20 +7,20 @@ WSG84.
 
 ## Properties
 
-| Field                        | Type                          | Cardinality | Mapping                             | Comment                                          |
-|------------------------------|-------------------------------|-------------|-------------------------------------|--------------------------------------------------|
-| Anzahl der Stellplätze       | integer                       | 1           | capacity                            |                                                  |
-| Ausrichtung                  | [Ausrichtung](#ausrichtung)   | ?           | orientation                         |                                                  |
-| Bemerkung                    | string                        | ?           | description                         |                                                  |
-| Beschränkung sonstiges       | string                        | ?           | description                         |                                                  |
-| fid                          | integer                       | 1           | uid                                 |                                                  |
-| Fläche                       | float                         | 1           |                                     |                                                  |
-| Frei für Parkausweis mit Nr. | string                        | ?           | description                         |                                                  |
-| Parkerlaubnis zeitlich       | string                        | ?           | description                         |                                                  |
-| Parkplatz Typ                | [ParkplatzTyp](#parkplatztyp) | 1           | name, purpose, type or restrictions | See ParkplatzTyp below                           |
-| Parkscheibe erforderlich     | string                        | ?           | description                         |                                                  |
-| Parkschein erforderlich      | string                        | ?           | fee_description, has_fee            | has_fee is set to true if this field is not null |
-| ueberpruefungsdatum          | date                          | 1           | static_data_updated_at              |                                                  |
+| Field                        | Type                          | Cardinality | Mapping                             | Comment                                              |
+|------------------------------|-------------------------------|-------------|-------------------------------------|------------------------------------------------------|
+| Anzahl der Stellpl\u00e4tze       | integer                       | 1           | capacity                            |                                                      |
+| Ausrichtung                  | [Ausrichtung](#ausrichtung)   | ?           | orientation                         |                                                      |
+| Bemerkung                    | string                        | ?           | description                         |                                                      |
+| Beschr\u00e4nkung sonstiges       | string                        | ?           | description                         |                                                      |
+| fid                          | integer                       | 1           | uid                                 |                                                      |
+| Fl\u00e4che                       | float                         | 1           |                                     |                                                      |
+| Frei f\u00fcr Parkausweis mit Nr. | string                        | ?           | description                         |                                                      |
+| Parkerlaubnis zeitlich       | string                        | ?           | description                         |                                                      |
+| Parkplatz Typ                | [ParkplatzTyp](#parkplatztyp) | 1           | name, purpose, type or restrictions | See ParkplatzTyp below                               |
+| Parkscheibe erforderlich     | string                        | ?           | description                         |                                                      |
+| Parkschein erforderlich      | string                        | ?           | fee_description, has_fee            | has_fee is set to true if this field is not null     |
+| ueberpruefungsdatum          | date                          | ?           | static_data_updated_at              | if not available, the import timepoint should be set |
 
 ### Ausrichtung
 

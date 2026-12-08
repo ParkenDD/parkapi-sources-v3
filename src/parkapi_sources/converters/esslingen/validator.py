@@ -67,7 +67,7 @@ class EsslingenParkingSiteInput:
     allow_time: str | None = Noneable(StringValidator()), Default(None)
     parking_disc_required: str | None = Noneable(StringValidator()), Default(None)
     parking_ticket_required: str | None = Noneable(StringValidator()), Default(None)
-    static_data_updated_at: date = DateValidator()
+    static_data_updated_at: date | None = Noneable(DateValidator()), Default(None)
 
     @staticmethod
     def __pre_validate__(input_data: Any, **kwargs: Any):
@@ -131,8 +131,10 @@ class EsslingenParkingSiteFeatureInput:
             if self.properties.Ausrichtung
             else None,
             geojson=self.geometry,
-            static_data_updated_at=datetime.combine(
-                self.properties.static_data_updated_at, time(12), tzinfo=timezone.utc
+            static_data_updated_at=(
+                datetime.combine(self.properties.static_data_updated_at, time(12), tzinfo=timezone.utc)
+                if self.properties.static_data_updated_at is not None
+                else datetime.now(tz=timezone.utc)
             ),
             has_realtime_data=False,
             description=', '.join(description) if description else None,
