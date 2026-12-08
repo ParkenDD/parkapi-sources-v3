@@ -81,10 +81,7 @@ class EsslingenParkingSiteInput:
             'Parkschein erforderlich': 'parking_ticket_required',
             'ueberpruefungsdatum': 'static_data_updated_at',
         }
-        normalized = {key_mapping.get(key, key): value for key, value in input_data.items()}
-        if isinstance(normalized.get('Ausrichtung'), str):
-            normalized['Ausrichtung'] = normalized['Ausrichtung'].lower()
-        return normalized
+        return {key_mapping.get(key, key): value for key, value in input_data.items()}
 
 
 @validataclass
