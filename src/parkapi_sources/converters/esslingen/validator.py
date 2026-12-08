@@ -107,6 +107,7 @@ class EsslingenParkingSiteFeatureInput:
 
         center = shapely.centroid(self.geometry)
         description = []
+        fee_description: list[str] = []
         if self.properties.Bemerkung:
             description.append(self.properties.Bemerkung)
         if self.properties.other_restrictions:
@@ -114,7 +115,7 @@ class EsslingenParkingSiteFeatureInput:
         if self.properties.allow_time:
             description.append(f'Parkerlaubnis: {self.properties.allow_time}')
         if self.properties.free_for_parking_parking_number:
-            description.append(f'Frei für Parkausweis-Nr {self.properties.free_for_parking_parking_number}')
+            fee_description.append(f'Frei für Parkausweis-Nr {self.properties.free_for_parking_parking_number}')
 
         static_parking_site_input = StaticParkingSiteInput(
             uid=str(self.properties.fid),
@@ -125,7 +126,7 @@ class EsslingenParkingSiteFeatureInput:
             lon=round_7d(center.x),
             capacity=self.properties.capacity,
             has_fee=self.properties.parking_ticket_required is not None,
-            fee_description=', '.join(description) if description else None,
+            fee_description=', '.join(fee_description) if fee_description else None,
             orientation=self.properties.Ausrichtung.to_parking_side_orientation()
             if self.properties.Ausrichtung
             else None,
@@ -134,6 +135,7 @@ class EsslingenParkingSiteFeatureInput:
                 self.properties.static_data_updated_at, time(12), tzinfo=timezone.utc
             ),
             has_realtime_data=False,
+            description=', '.join(description) if description else None,
         )
 
         match self.properties.parking_type:
