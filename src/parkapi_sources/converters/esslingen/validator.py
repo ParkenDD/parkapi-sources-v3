@@ -51,6 +51,7 @@ class EsslingenOrientation(Enum):
             self.PARALLEL: ParkingOrientation.PARALLEL,
             self.DIAGONAL: ParkingOrientation.DIAGONAL,
             self.PERPENDICULAR: ParkingOrientation.PERPENDICULAR,
+            self.MISC: ParkingOrientation.PERPENDICULAR,
         }.get(self)
 
 
