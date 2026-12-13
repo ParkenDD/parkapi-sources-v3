@@ -67,8 +67,8 @@ class NeckarsulmBikePushConverter(CsvConverter, ParkingSiteBaseConverter):
             # Convert geo-coordinates
             if input_dict['lat'] and input_dict['lon']:
                 coordinates = self.proj(float(input_dict['lon']), float(input_dict['lat']), inverse=True)
-                input_dict['lat'] = coordinates[1]
-                input_dict['lon'] = coordinates[0]
+                input_dict['lat'] = round(coordinates[1], 7)
+                input_dict['lon'] = round(coordinates[0], 7)
 
             try:
                 static_parking_site_inputs.append(self.static_parking_site_validator.validate(input_dict))
