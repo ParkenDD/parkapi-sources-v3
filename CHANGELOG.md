@@ -1,5 +1,37 @@
 # Changelog
 
+## 0.45.0
+
+Released 2026-12-13
+
+### Features
+
+* New DATEX II converters via Mobilithek: `autohof_24_leipzig`, `autohof_24_woerrstadt`, `kravag`, `trier` and
+  `vmz_niedersachsen`
+* DATEX II inter urban parking sites with `parkingUsageScenario` `truckParking` and no lorry groups get a truck
+  restriction covering the whole capacity
+* DATEX II inter urban parking sites accept `parkingRecordVersionTime` without timezone and treat it as local time
+* `konstanz_disabled` uses the new data source, with one parking spot per feature including address, description,
+  type and orientation
+* `freiburg_disabled_static` sets the parking spot type `ON_STREET`
+* `esslingen` supports the new data structure, including resident parking, separated descriptions and fee
+  descriptions and an optional update date
+
+### Fixes
+
+* Projected coordinates are rounded to 7 decimal places, so outputs are the same on all platforms, e.g. Ubuntu 24.04
+  and 26.04
+* README and converter docstrings describe the DATEX II issues of Mobilithek sources in more detail, including links
+  to the published issues
+
+### Maintenance
+
+* Mapping documents for `autohof_24_leipzig`, `autohof_24_woerrstadt`, `contipark`, `kravag`, `trier` and
+  `vmz_niedersachsen`
+* Add mypy to dev dependencies
+* Dependency updates
+
+
 ## 0.44.0
 
 Released 2026-10-26
