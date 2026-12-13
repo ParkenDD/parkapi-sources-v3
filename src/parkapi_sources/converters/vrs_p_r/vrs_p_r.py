@@ -66,8 +66,8 @@ class VrsParkAndRidePushConverter(NormalizedXlsxConverter, ParkingSiteBaseConver
             float(parking_site_dict.get('lat_utm')),
             inverse=True,
         )
-        parking_site_dict['lat'] = coordinates[1]
-        parking_site_dict['lon'] = coordinates[0]
+        parking_site_dict['lat'] = round(coordinates[1], 7)
+        parking_site_dict['lon'] = round(coordinates[0], 7)
 
         parking_site_dict['opening_hours'] = parking_site_dict['opening_hours'].replace('-00:00', '-24:00')
         parking_site_dict['purpose'] = PurposeType.CAR.name

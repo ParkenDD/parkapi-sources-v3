@@ -6,6 +6,7 @@ Use of this source code is governed by an MIT-style license that can be found in
 import json
 from typing import Any
 
+import numpy as np
 import pyproj
 from shapely import GeometryType, GEOSException, from_geojson, get_type_id, transform
 from shapely.geometry.base import BaseGeometry
@@ -44,6 +45,13 @@ class GeoJSONGeometryValidator(Validator):
             raise InvalidGeoJSONGeometryError(reason='Invalid geometry type')
 
         if self.projection is not None:
-            geometry = transform(geometry, lambda *args: self.projection(*args, inverse=True), interleaved=False)
+            geometry = transform(geometry, self._project_coordinates, interleaved=False)
 
         return geometry
+
+    def _project_coordinates(self, *args: np.ndarray) -> tuple[np.ndarray, ...]:
+        """
+        Projects coordinates and rounds them to 7 decimal places (~1 cm), because the last digits of projected floats
+        differ between platforms (e.g. different libm versions), which would make outputs non-deterministic.
+        """
+        return tuple(np.round(value, 7) for value in self.projection(*args, inverse=True))

@@ -11,6 +11,7 @@ from validataclass.validators import DecimalValidator, IntegerValidator, StringV
 
 from parkapi_sources.models import StaticParkingSiteInput
 from parkapi_sources.models.enums import ParkingSiteType, PurposeType
+from parkapi_sources.util import round_7d
 from parkapi_sources.validators import PointCoordinateTupleValidator
 
 
@@ -23,8 +24,8 @@ class ReutlingenBikeRowInput:
 
     def to_parking_site_input(self, proj: pyproj.Proj) -> StaticParkingSiteInput:
         coordinates = proj(float(self.coordinates[0]), float(self.coordinates[1]), inverse=True)
-        lat = coordinates[1]
-        lon = coordinates[0]
+        lat = round_7d(coordinates[1])
+        lon = round_7d(coordinates[0])
 
         if self.name and self.additional_name:
             name = f'{self.name}, {self.additional_name}'
