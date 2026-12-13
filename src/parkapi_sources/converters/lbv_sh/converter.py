@@ -16,7 +16,9 @@ class LbvShPullConverter(
     ParkingSiteBaseConverter,
 ):
     """
-    The parking locations of the static data have no coordinates, so no parking site can be imported.
+    The static data is not valid DATEX II according to the ITP profile: the parking record lacks the required
+    parkingSiteAddress, parkingAccess and parkingStandardsAndSecurity elements. Additionally, the parking location has
+    no coordinates, so no parking site can be imported. See https://github.com/datex2-tools/datex2-publications-issues/issues/11
     """
 
     config_key = 'LBV_SH'

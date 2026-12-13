@@ -19,7 +19,8 @@ class ChristophorusPullConverter(
     The data is not valid DATEX II: it does not validate against its declared profile Parkraummanagement DATEX II v3. The
     payload is wrapped in a messageContainer, the static data uses a hierarchyElementGeneral of type ParkingArea instead
     of parking records and the realtime data uses parkingStatusInformation instead of parking record status, which are
-    not part of the profile. So no parking site can be imported.
+    not part of the profile. The realtime data is valid DATEX II v3.7, the static data is not (ParkingArea,
+    totalCapacity, services, gml coordinates). So no parking site can be imported. See https://github.com/datex2-tools/datex2-publications-issues/issues/6
     """
 
     config_key = 'CHRISTOPHORUS'

@@ -16,8 +16,9 @@ class FrankfurtPullConverter(
     ParkingSiteBaseConverter,
 ):
     """
-    The data is not valid DATEX II: it does not validate against its declared profile Parkraummanagement DATEX II v3
-    (parkingSpaceOrGroupIdentifier at the static data and parkingStatusValidity at the realtime data are not part of it).
+    The data is not valid DATEX II: it does not validate against its declared profile Parkraummanagement DATEX II v3.
+    parkingSpaceOrGroupIdentifier and parkingReservation in groups of parking spaces at the static data and
+    parkingStatusValidity at the realtime data are valid DATEX II v3.1, but not part of the profile. See https://github.com/datex2-tools/datex2-publications-issues/issues/5
     """
 
     config_key = 'FRANKFURT'

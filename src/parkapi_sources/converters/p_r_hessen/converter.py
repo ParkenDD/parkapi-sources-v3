@@ -16,8 +16,9 @@ class PRHessenPullConverter(
     ParkingSiteBaseConverter,
 ):
     """
-    The data is not valid DATEX II: the root element is PayloadPublication instead of payload, so no parking site can be
-    imported.
+    The data is not valid DATEX II: the root element is PayloadPublication (the type name) instead of payload, so no
+    parking site can be imported. With the root element renamed, both documents validate against the Parkraummanagement
+    02-00-00 schemas the publisher uploaded. See https://github.com/datex2-tools/datex2-publications-issues/issues/9
     """
 
     config_key = 'P_R_HESSEN'

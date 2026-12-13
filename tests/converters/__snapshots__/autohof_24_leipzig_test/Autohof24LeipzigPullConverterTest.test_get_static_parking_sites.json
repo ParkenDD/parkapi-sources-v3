@@ -1,0 +1,28 @@
+[
+  {
+    "address": "12 Osterhofener Str., 93047 Regensburg",
+    "capacity": 151,
+    "external_identifiers": [],
+    "has_realtime_data": true,
+    "lat": "51.40252",
+    "lon": "12.18168",
+    "name": "24-Autohof Leipzig Flugha",
+    "operator_name": "24-RE Real Estate GmbH",
+    "park_and_ride_type": [],
+    "purpose": "CAR",
+    "restrictions": [
+      {
+        "capacity": 151,
+        "hours": null,
+        "max_stay": null,
+        "realtime_capacity": null,
+        "realtime_free_capacity": null,
+        "type": "TRUCK"
+      }
+    ],
+    "static_data_updated_at": "2026-11-01T07:23:13Z",
+    "tags": [],
+    "type": "OFF_STREET_PARKING_GROUND",
+    "uid": "DE000000-2000-0000-0000-0321216000000"
+  }
+]

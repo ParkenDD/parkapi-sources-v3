@@ -1,0 +1,20 @@
+[
+  {
+    "realtime_data_updated_at": "2026-11-01T08:24:32Z",
+    "realtime_free_capacity": 54,
+    "restrictions": [],
+    "uid": "ahlten"
+  },
+  {
+    "realtime_data_updated_at": "2026-11-01T08:24:32Z",
+    "realtime_free_capacity": 156,
+    "restrictions": [],
+    "uid": "bennemuehlen"
+  },
+  {
+    "realtime_data_updated_at": "2026-11-01T08:24:32Z",
+    "realtime_free_capacity": 310,
+    "restrictions": [],
+    "uid": "wunstorf-nordseite"
+  }
+]

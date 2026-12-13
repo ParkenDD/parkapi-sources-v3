@@ -16,7 +16,11 @@ class HallePullConverter(
     ParkingSiteBaseConverter,
 ):
     """
-    The data is not valid DATEX II: the static and realtime documents lack the required exchange element.
+    The data is not valid DATEX II according to the MDM ParkingFacility profile: both documents lack the required
+    exchange and genericPublicationName elements, the parking facilities lack the required version attribute and the
+    references lack the required targetClass attribute. Additionally, parkingFacilityTableName, openAllYear,
+    parkingFacilityExitRate and parkingFacilityFillRate are not part of the MDM profile. The parking facility P03 has no
+    capacity, so it cannot be imported. See https://github.com/datex2-tools/datex2-publications-issues/issues/4
     """
 
     config_key = 'HALLE'

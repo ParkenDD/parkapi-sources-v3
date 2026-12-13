@@ -6,9 +6,10 @@ type `InterUrbanParkingSite`. For each `parkingRecord` a `ParkingSite` is genera
 `InterUrbanParkingSiteMixin`. Realtime data is provided in a separate Datex II `ParkingStatusPublication` and handled by
 the generic class `ParkingRecordStatusMixin`.
 
-**Broken:** the static data is not valid DATEX II. The parking location has the coordinates `0` / `0`, so the parking
-site fails the validation and no parking site is imported. The realtime data is imported, but references a parking site
-which does not exist. Additionally, `contactDetailsStreet` and `contactDetailsHouseNumber` are swapped.
+**Implausible data:** the data is valid against its ITP profile, but `parkingSiteAddress` is located in Hamburg instead
+of Dummerstorf (probably the address of the operator), and `contactDetailsStreet` and `contactDetailsHouseNumber` are
+swapped. Both are imported as delivered. Until November 2026, the parking location had the coordinates `0` / `0`, so no
+parking site could be imported.
 
 Static values:
 
@@ -27,7 +28,7 @@ Static values:
 | parkingName.values.value      | string                                                          | 1           | name                   | German value (`lang="de"`)                 |
 | parkingRecordVersionTime      | datetime                                                        | 1           | static_data_updated_at |                                            |
 | operator                      | [operator](#operator)                                           | 1           | operator_name          |                                            |
-| parkingLocation               | [parkingLocation](#parkingLocation)                             | 1           |                        | always `0` / `0`                           |
+| parkingLocation               | [parkingLocation](#parkingLocation)                             | 1           | lat, lon               |                                            |
 | tariffsAndPayment.chargeBand  | object                                                          | 1           |                        | one charge in `eur`, not used              |
 | groupOfParkingSpaces          | [groupOfParkingSpaces](#groupOfParkingSpaces)                   | 1           | capacity, restrictions |                                            |
 | parkingSiteAddress            | [parkingSiteAddress](#parkingSiteAddress)                       | 1           | address                |                                            |
@@ -47,8 +48,8 @@ Static values:
 | Datex II field             | Type    | Cardinality | Mapping | Comment                    |
 |----------------------------|---------|-------------|---------|----------------------------|
 | @type                      | enum    | 1           |         | `xsi:type`, always `Point` |
-| pointCoordinates.latitude  | numeric | 1           | lat     | always `0`                 |
-| pointCoordinates.longitude | numeric | 1           | lon     | always `0`                 |
+| pointCoordinates.latitude  | numeric | 1           | lat     |                            |
+| pointCoordinates.longitude | numeric | 1           | lon     |                            |
 
 ### groupOfParkingSpaces
 
@@ -71,7 +72,7 @@ missing. As street and house number are swapped in the data, the address starts 
 | contactDetailsStreet      | string | 1           | address | contains the house number |
 | contactDetailsHouseNumber | string | 1           | address | contains the street       |
 | contactDetailsPostcode    | string | 1           | address |                           |
-| contactDetailsCity.values | string | 1           | address |                           |
+| contactDetailsCity.values | string | 1           | address | always `Hamburg`          |
 
 ### parkingAccess
 
@@ -93,7 +94,7 @@ Each `parkingRecordStatus` references a `parkingRecord` by id.
 | @type                                        | enum                                                  | 1           |                          | `xsi:type`, always `ParkingSiteStatus`        |
 | parkingRecordReference.@id                   | string                                                | 1           | uid                      | matched against the static `parkingRecord` id |
 | parkingStatusOriginTime                      | datetime                                              | ?           | realtime_data_updated_at | defaults to import time if absent             |
-| parkingOccupancy.parkingNumberOfVacantSpaces | integer                                               | 1           | realtime_free_capacity   | always `0`                                    |
+| parkingOccupancy.parkingNumberOfVacantSpaces | integer                                               | 1           | realtime_free_capacity   | always `0` until November 2026                |
 | parkingSiteStatus                            | enum                                                  | 1           |                          | always `unknown`, not used                    |
 | parkingSiteOpeningStatus                     | [ParkingSiteOpeningStatus](#ParkingSiteOpeningStatus) | 1           | realtime_opening_status  | always `statusUnknown`                        |
 

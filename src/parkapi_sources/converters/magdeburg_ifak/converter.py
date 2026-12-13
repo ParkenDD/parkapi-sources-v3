@@ -17,7 +17,8 @@ class MagdeburgIfakPullConverter(
 ):
     """
     The data is not valid DATEX II: the documents lack the required modelBaseVersion attribute, and the realtime data
-    contains negative numbers of occupied spaces.
+    contains negative numbers of occupied spaces. Additionally, the realtime occupancy of PH02 is -100 % and outdated,
+    and PH03 has no realtime status. See https://github.com/datex2-tools/datex2-publications-issues/issues/13
     """
 
     config_key = 'MAGDEBURG_IFAK'

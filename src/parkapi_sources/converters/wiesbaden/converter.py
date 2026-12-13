@@ -19,7 +19,8 @@ class WiesbadenPullConverter(
     ParkingSiteBaseConverter,
 ):
     """
-    The static data is not valid DATEX II: the opening times use times like 00:00 instead of 00:00:00.
+    The static data is not valid DATEX II: the opening times use times like 00:00 instead of 00:00:00, which xs:time
+    requires. See https://github.com/datex2-tools/datex2-publications-issues/issues/14
     """
 
     config_key = 'WIESBADEN'

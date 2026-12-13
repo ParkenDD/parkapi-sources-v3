@@ -6,6 +6,7 @@ Use of this source code is governed by an MIT-style license that can be found in
 from .aachen import AachenPullConverter
 from .aalen import AalenPullConverter
 from .apcoa import ApcoaPullConverter
+from .autohof_24 import Autohof24LeipzigPullConverter, Autohof24WoerrstadtPullConverter
 from .bahn_v2 import BahnV2PullConverter
 from .base_converter import BaseConverter
 from .basel import BaselPullConverter
@@ -81,6 +82,7 @@ from .koeln import KoelnPullConverter
 from .konstanz import KonstanzPullConverter
 from .konstanz_bike import KonstanzBikePullConverter
 from .konstanz_disabled import KonstanzDisabledPullConverter
+from .kravag import KravagPullConverter
 from .ladenburg_parkraumcheck import LadenburgParkraumcheckPushConverter
 from .lbv_sh import LbvShPullConverter
 from .magdeburg import MagdeburgPullConverter
@@ -108,11 +110,13 @@ from .reutlingen_bike import ReutlingenBikePushConverter
 from .reutlingen_disabled import ReutlingenDisabledPushConverter
 from .stuttgart import StuttgartPushConverter
 from .toll_collect import TollCollectPullConverter
+from .trier import TrierPullConverter
 from .trucklounge_ecopark import TruckloungeEcoparkPullConverter
 from .ulm import UlmPullConverter
 from .ulm_sensors import UlmSensorsPullConverter
 from .velobrix import VelobrixPullConverter
 from .vgn import VgnPullConverter
+from .vmz_niedersachsen import VmzNiedersachsenPullConverter
 from .vrn_p_r import VrnParkAndRidePullConverter
 from .vrs import VrsBondorfPullConverter, VrsKirchheimPullConverter, VrsNeustadtPullConverter, VrsVaihingenPullConverter
 from .vrs_p_r import VrsParkAndRidePushConverter

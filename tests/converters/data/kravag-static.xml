@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<d2LogicalModel xmlns="http://datex2.eu/schema/2/2_0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" modelBaseVersion="2" xsi:schemaLocation="http://datex2.eu/schema/2/2_0 ITP_Deutschland_ParkingTable.xsd">
+  <exchange>
+    <supplierIdentification>
+      <country>de</country>
+      <nationalIdentifier>DE-MDM-KRAVAG-TP</nationalIdentifier>
+    </supplierIdentification>
+  </exchange>
+  <payloadPublication xsi:type="GenericPublication" lang="de">
+    <publicationTime>2026-11-28T06:50:00.0</publicationTime>
+    <publicationCreator>
+      <country>de</country>
+      <nationalIdentifier>DE-MDM-KRAVAG-TP</nationalIdentifier>
+    </publicationCreator>
+    <genericPublicationName>ParkingTablePublication</genericPublicationName>
+    <genericPublicationExtension>
+      <parkingTablePublication>
+        <parkingTable id="73cde10d-c894-4956-b570-538d9ae0f42b" version="3">
+          <parkingTableName>
+            <values>
+              <value lang="de"><![CDATA[KRAVAG Truck Parking]]></value>
+            </values>
+          </parkingTableName>
+          <parkingTableVersionTime>2026-11-28T06:50:00.0</parkingTableVersionTime>
+          <parkingRecord id="1c9ac0159c94d8d0cbedc973445af2da" xsi:type="InterUrbanParkingSite" version="1">
+            <parkingName>
+              <values>
+                <value lang="de"><![CDATA[KRAVAG TP - Hartmann]]></value>
+              </values>
+            </parkingName>
+            <parkingDescription>
+              <values>
+                <value lang="de"><![CDATA[***English version below***
+
+**Hinweis Umbrücken**
+Auf diesem Parkplatz ist das Umbrücken grundsätzlich erlaubt. Um Beschädigungen am Asphalt zu verhindern, müssen zwingend Unterlegbretter verwendet werden.
+
+**Notice trailer swapping**
+Switching trailers is generally allowed in this parking area. To prevent damage to the asphalt, support boards must be used without exception.
+
+---
+
+**Parkplätze**
+Die Parkplätze sind auf der Rückseite des Gebäudes. Bitte beachten Sie das Luftbild.
+
+**Sanitäranlagen**
+Ein Sanitärcontainer mit Toilette und Dusche steht auf der Rückseite des Gebäudes direkt neben den Parkbuchten.
+
+**Supermarkt**
+Die nächste Einkaufsmöglichkeit sind:
+- [Nahkauf](https://maps.app.goo.gl/TjdyzjHmpoBKBu7Q8) (1,3 km) Hinweis: bitte das Gelände über das Drehkreuz verlassen.
+- [LIDL](https://maps.app.goo.gl/cFuigykjkya8khTTA) (2,5km)
+
+**Gastronomie**
+- Kesselheimer Backstübchen (500m).
+- Lieferdienst: [Pizza Bella Vista](https://www.bellavista-koblenz.de/?utm_source=google&utm_medium=cpc&utm_campaign=S(C)%5BSup_14383%5D&bt_keyword=Pizza-Bella-Vista&bt_targeting=Koblenz&gclid=CLPH47yI6MwCFQ4TGwodWYoEDQ) (850m).
+- [MyDöner](https://website--282229760343915511530-restaurant.business.site/?utm_source=gmb&utm_medium=referral) (1km).
+- [Bäckerei Hoefer](https://www.baeckerei-hoefer.de/) (2,1km).
+
+**Apotheke**
+[Apotheke im Globus Koblenz](https://apotheke-im-globus-koblenz.de/website/) (3,3km).
+
+**Extras**
+- [LNG Tankstelle](https://www.q1.eu/de/tankstellen/koblenz-zur-bergpflege-q1-lng-tankstelle-247-express)
+- Truck Team Koblenz Lkw-Pannen und Reifennotdienst 24h; +49 1514 6124000.
+
+---
+
+**ENGLISH**
+
+**Parkings**
+The truckpark is behind the building. Please follow the KRAVAG Truck Parking signs. Notice aerial image.
+
+**Sanitary rooms**
+Toilet and shower are located in the sanitary container next to the truck park at the backside of the building.
+
+**Supermarket**
+Next supermarkets are:
+-[Nahkauf](https://maps.app.goo.gl/TjdyzjHmpoBKBu7Q8) (1,3 km) Note: please leave the site via the turnstile.
+- [LIDL](https://maps.app.goo.gl/cFuigykjkya8khTTA) (2,5km)
+
+
+**Food & Beverage**
+- „Kesselheimer Backstübchen“ (Bakery) (500m).
+- Delivery service: [Pizza Bella Vista](https://www.bellavista-koblenz.de/?utm_source=google&utm_medium=cpc&utm_campaign=S(C)%5BSup_14383%5D&bt_keyword=Pizza-Bella-Vista&bt_targeting=Koblenz&gclid=CLPH47yI6MwCFQ4TGwodWYoEDQ) (850m).
+- [MyDöner](https://website--282229760343915511530-restaurant.business.site/?utm_source=gmb&utm_medium=referral) (1km).
+- [Bakery Hoefer](https://www.baeckerei-hoefer.de/) (2,1km).
+
+**Pharmacy**
+[Apotheke im Globus Koblenz](https://apotheke-im-globus-koblenz.de/website/) (3,3km).
+
+**Extras**
+- [LNG Gas Stop](https://www.q1.eu/de/tankstellen/koblenz-zur-bergpflege-q1-lng-tankstelle-247-express)
+- Truck Team Koblenz Tire and repair service 24h; +49 1514 6124000.]]></value>
+              </values>
+            </parkingDescription>
+            <parkingRecordVersionTime>2025-04-04T15:56:07.0</parkingRecordVersionTime>
+            <parkingNumberOfSpaces>4</parkingNumberOfSpaces>
+            <operator id="eed3d424-eaf7-11f1-98ad-02420a00051d" version="2" xsi:type="ContactDetails">
+              <contactDetailsTelephoneNumber><![CDATA[+491736693070]]></contactDetailsTelephoneNumber>
+              <contactDetailsEMail><![CDATA[hp.hartmann@hartmannposteingang.de]]></contactDetailsEMail>
+            </operator>
+            <parkingLocation xsi:type="Point">
+              <pointByCoordinates>
+                <pointCoordinates>
+                  <latitude>50.39687075785</latitude>
+                  <longitude>7.5747548243019</longitude>
+                </pointCoordinates>
+              </pointByCoordinates>
+            </parkingLocation>
+            <parkingSiteAddress id="aece2406-3af9-414d-a740-9dc8b6967f99" xsi:type="ContactDetails" version="1">
+              <contactDetailsStreet><![CDATA[Bergpflege]]></contactDetailsStreet>
+              <contactDetailsHouseNumber><![CDATA[47]]></contactDetailsHouseNumber>
+              <contactDetailsPostcode><![CDATA[56070]]></contactDetailsPostcode>
+              <contactDetailsCity>
+                <values>
+                  <value lang="de"><![CDATA[Koblenz]]></value>
+                </values>
+              </contactDetailsCity>
+              <country>de</country>
+            </parkingSiteAddress>
+            <parkingUsageScenario scenarioIndex="0">
+              <parkingUsageScenario>
+                <parkingUsageScenario>truckParking</parkingUsageScenario>
+              </parkingUsageScenario>
+            </parkingUsageScenario>
+            <parkingAccess id="d14b5220-6350-419a-b836-561fe952a749">
+              <accessCategory>vehicleEntrance</accessCategory>
+              <primaryRoad>
+                <roadIdentifier>
+                  <values>
+                    <value lang="de"><![CDATA[Bergpflege 47]]></value>
+                  </values>
+                </roadIdentifier>
+                <roadDestination>
+                  <values>
+                    <value lang="de"><![CDATA[56070 Koblenz]]></value>
+                  </values>
+                </roadDestination>
+              </primaryRoad>
+              <location xsi:type="Point">
+                <pointByCoordinates>
+                  <pointCoordinates>
+                    <latitude>50.39687075785</latitude>
+                    <longitude>7.5747548243019</longitude>
+                  </pointCoordinates>
+                </pointByCoordinates>
+              </location>
+            </parkingAccess>
+            <parkingStandardsAndSecurity>
+              <parkingSecurity>lighting</parkingSecurity>
+              <parkingSecurity>fences</parkingSecurity>
+              <parkingSecurity>socialControl</parkingSecurity>
+              <parkingSecurity>other</parkingSecurity>
+            </parkingStandardsAndSecurity>
+            <interUrbanParkingSiteLocation>other</interUrbanParkingSiteLocation>
+          </parkingRecord>
+          <parkingRecord id="be83ab3ecd0db773eb2dc1b0a17836a1" xsi:type="InterUrbanParkingSite" version="1">
+            <parkingName>
+              <values>
+                <value lang="de"><![CDATA[KRAVAG TP - Stutz Logistik GmbH]]></value>
+              </values>
+            </parkingName>
+            <parkingDescription>
+              <values>
+                <value lang="de"><![CDATA[***English version below***
+---
+**Parkplätze**
+Freie Parkplatzwahl.
+
+**Sanitäranlagen**
+Auf dem Gelände besteht die Möglichkeit einen Sanitärcontainer mit Dusche und Toilette zu nutzen.
+
+**Supermarkt**
+Nächster Supermarkt ist:
+-[LIDL](https://maps.app.goo.gl/Vi9AaGveF16eQruY9) (4,4km)
+
+**Gastronomie**
+-[Pizza Heimservice Trevi](https://maps.app.goo.gl/33NKwAZx7zBaRB9V7) (750m)
+-[Gaststätte Bürgerstuben](https://maps.app.goo.gl/A6V8XCCWHCq97Ja6A) (1,1 km)
+-[The Best Kebab](https://maps.app.goo.gl/VNY7oZtZh8jp5ymi9) (900m)
+-[Marxen's Bäckerei GmbH](https://maps.app.goo.gl/7D9bNTS8doKNPF6y6) (1,2 km)
+
+**Apotheke**
+-[Laurentius-Apotheke]( https://maps.app.goo.gl/JU5qL6kekATCNsNh8) (4,4km)
+
+
+
+---
+
+**ENGLISH**
+**Parkings**
+Free choice of parking space.
+
+**Sanitary rooms**
+On the premises, there is the possibility to use a sanitary container with a shower and toilet.
+
+**Supermarket**
+Next supermarket is:
+-[LIDL](https://maps.app.goo.gl/Vi9AaGveF16eQruY9) (4,4km)
+
+**Food & Beverage**
+-[Pizza Heimservice Trevi](https://maps.app.goo.gl/33NKwAZx7zBaRB9V7) (750m)
+-[Gaststätte Bürgerstuben](https://maps.app.goo.gl/A6V8XCCWHCq97Ja6A) (1,1 km)
+-[The Best Kebab](https://maps.app.goo.gl/VNY7oZtZh8jp5ymi9) (900m)
+-[Marxen's Bäckerei GmbH](https://maps.app.goo.gl/7D9bNTS8doKNPF6y6) (1,2 km)
+
+**Pharmacy**
+-[Laurentius-Apotheke]( https://maps.app.goo.gl/JU5qL6kekATCNsNh8) (4,4km)]]></value>
+              </values>
+            </parkingDescription>
+            <parkingRecordVersionTime>2025-04-04T15:56:09.0</parkingRecordVersionTime>
+            <parkingNumberOfSpaces>31</parkingNumberOfSpaces>
+            <operator id="eed46830-eaf7-11f1-8bde-02420a00051d" version="2" xsi:type="ContactDetails">
+              <contactDetailsTelephoneNumber><![CDATA[+496861791057]]></contactDetailsTelephoneNumber>
+              <contactDetailsEMail><![CDATA[raphael.stutz@stutz-logistik.com]]></contactDetailsEMail>
+            </operator>
+            <parkingLocation xsi:type="Point">
+              <pointByCoordinates>
+                <pointCoordinates>
+                  <latitude>49.468134</latitude>
+                  <longitude>6.610913</longitude>
+                </pointCoordinates>
+              </pointByCoordinates>
+            </parkingLocation>
+            <parkingSiteAddress id="d786c12d-3a0e-49ee-849d-ff41df53e106" xsi:type="ContactDetails" version="1">
+              <contactDetailsStreet><![CDATA[In d. Bruchwies]]></contactDetailsStreet>
+              <contactDetailsHouseNumber><![CDATA[4]]></contactDetailsHouseNumber>
+              <contactDetailsPostcode><![CDATA[66663]]></contactDetailsPostcode>
+              <contactDetailsCity>
+                <values>
+                  <value lang="de"><![CDATA[Merzig]]></value>
+                </values>
+              </contactDetailsCity>
+              <country>de</country>
+            </parkingSiteAddress>
+            <parkingUsageScenario scenarioIndex="0">
+              <parkingUsageScenario>
+                <parkingUsageScenario>truckParking</parkingUsageScenario>
+              </parkingUsageScenario>
+            </parkingUsageScenario>
+            <parkingAccess id="7cf26af3-55ac-470a-a160-32ab35c6e6da">
+              <accessCategory>vehicleEntrance</accessCategory>
+              <primaryRoad>
+                <roadIdentifier>
+                  <values>
+                    <value lang="de"><![CDATA[In d. Bruchwies 4]]></value>
+                  </values>
+                </roadIdentifier>
+                <roadDestination>
+                  <values>
+                    <value lang="de"><![CDATA[66663 Merzig]]></value>
+                  </values>
+                </roadDestination>
+              </primaryRoad>
+              <location xsi:type="Point">
+                <pointByCoordinates>
+                  <pointCoordinates>
+                    <latitude>49.468134</latitude>
+                    <longitude>6.610913</longitude>
+                  </pointCoordinates>
+                </pointByCoordinates>
+              </location>
+            </parkingAccess>
+            <parkingStandardsAndSecurity>
+              <parkingSecurity>lighting</parkingSecurity>
+              <parkingSecurity>fences</parkingSecurity>
+              <parkingSecurity>socialControl</parkingSecurity>
+              <parkingSecurity>other</parkingSecurity>
+            </parkingStandardsAndSecurity>
+            <interUrbanParkingSiteLocation>other</interUrbanParkingSiteLocation>
+          </parkingRecord>
+        </parkingTable>
+      </parkingTablePublication>
+    </genericPublicationExtension>
+  </payloadPublication>
+</d2LogicalModel>
