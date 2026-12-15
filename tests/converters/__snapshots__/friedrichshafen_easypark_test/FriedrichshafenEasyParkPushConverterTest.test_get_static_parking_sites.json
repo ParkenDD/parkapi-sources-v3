@@ -1568,7 +1568,7 @@
     "uid": "44"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Behindertenparkplätze",
     "external_identifiers": [],
     "fee_description": "Behindertenparkplätze; Mit Parkscheibe",
@@ -1781,7 +1781,7 @@
     "uid": "50"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtig: Mo-Sa 8-20; Gebührenpflichtiges Parken: 60 min",
@@ -2189,7 +2189,7 @@
     "uid": "62"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenfreies Parken",
     "external_identifiers": [],
     "fee_description": "Gebührenfreies Parken",
@@ -4993,7 +4993,7 @@
     "uid": "136"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken/Bewohnerparken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken/Bewohnerparken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtiges Parken/Bewohnerparken: Mo-Sa 8-20",
@@ -5036,7 +5036,7 @@
     "uid": "137"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken/Bewohnerparken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken/Bewohnerparken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtiges Parken/Bewohnerparken: Mo-Sa 8-20",
@@ -6455,7 +6455,7 @@
     "uid": "170"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken/Bewohnerparken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken/Bewohnerparken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtiges Parken/Bewohnerparken: Mo-Sa 8-20",
@@ -10619,7 +10619,7 @@
     "uid": "275"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Bewohnerparken",
     "external_identifiers": [],
     "fee_description": "Bewohnerparken",
@@ -10877,7 +10877,7 @@
     "uid": "281"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken/Bewohnerparken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken/Bewohnerparken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtiges Parken/Bewohnerparken: Mo-Sa 8-20",
@@ -11864,7 +11864,7 @@
     "uid": "305"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenfreies Parken",
     "external_identifiers": [],
     "fee_description": "Gebührenfreies Parken",
@@ -13012,7 +13012,7 @@
     "uid": "334"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken/Bewohnerparken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken/Bewohnerparken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtiges Parken/Bewohnerparken: Mo-Sa 8-20",
@@ -13614,7 +13614,7 @@
     "uid": "348"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken/Bewohnerparken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken/Bewohnerparken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtiges Parken/Bewohnerparken: Mo-Sa 8-20",
@@ -14646,7 +14646,7 @@
     "uid": "372"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken/Bewohnerparken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken/Bewohnerparken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtiges Parken/Bewohnerparken: Mo-Sa 8-20",
@@ -16368,7 +16368,7 @@
     "uid": "420"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken/Bewohnerparken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken/Bewohnerparken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtiges Parken/Bewohnerparken: Mo-Sa 8-20",
@@ -16649,7 +16649,7 @@
     "uid": "428"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenfreies Parken",
     "external_identifiers": [],
     "fee_description": "Gebührenfreies Parken",
@@ -16989,7 +16989,7 @@
     "uid": "438"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtig: Mo-Sa 8-20; Gebührenpflichtiges Parken: 60 min",
@@ -17023,7 +17023,7 @@
     "uid": "439"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtig: Mo-Sa 8-20; Gebührenpflichtiges Parken: 60 min",
@@ -17261,7 +17261,7 @@
     "uid": "446"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken/Bewohnerparken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken/Bewohnerparken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtiges Parken/Bewohnerparken: Mo-Sa 8-20",
@@ -18219,7 +18219,7 @@
     "uid": "471"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtig: Mo-Sa 8-20; Gebührenpflichtiges Parken: 60 min",
@@ -18389,7 +18389,7 @@
     "uid": "476"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenfreies Parken",
     "external_identifiers": [],
     "fee_description": "Gebührenfreies Parken",
@@ -19216,7 +19216,7 @@
     "uid": "499"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenfreies Parken",
     "external_identifiers": [],
     "fee_description": "Gebührenfreies Parken",
@@ -22521,7 +22521,7 @@
     "uid": "579"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Bewohnerparken",
     "external_identifiers": [],
     "fee_description": "Bewohnerparken; Bewohnerparken: Mo-Fr; Gebührenfreies Parken: Sa, So",
@@ -23386,7 +23386,7 @@
     "uid": "601"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenfreies Parken",
     "external_identifiers": [],
     "fee_description": "Gebührenfreies Parken",
@@ -23916,7 +23916,7 @@
     "uid": "615"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken/Bewohnerparken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken/Bewohnerparken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtiges Parken/Bewohnerparken: Mo-Sa 8-20",
@@ -26195,7 +26195,7 @@
     "uid": "668"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtig: Mo-Sa 8-20",
@@ -26229,7 +26229,7 @@
     "uid": "669"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtig: Mo-Sa 8-20",
@@ -26263,7 +26263,7 @@
     "uid": "670"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtig: Mo-Sa 8-20",
@@ -26297,7 +26297,7 @@
     "uid": "671"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtig: Mo-Sa 8-20",
@@ -29678,7 +29678,7 @@
     "uid": "767"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken/Bewohnerparken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken/Bewohnerparken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtiges Parken/Bewohnerparken: Mo-Sa 8-20",
@@ -35038,7 +35038,7 @@
     "uid": "913"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenfreies Parken",
     "external_identifiers": [],
     "fee_description": "Gebührenfreies Parken",
@@ -35140,7 +35140,7 @@
     "uid": "916"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenfreies Parken",
     "external_identifiers": [],
     "fee_description": "Gebührenfreies Parken",
@@ -35668,7 +35668,7 @@
     "uid": "931"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Behindertenparkplätze",
     "external_identifiers": [],
     "fee_description": "Behindertenparkplätze",
@@ -37339,7 +37339,7 @@
     "uid": "973"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken/Bewohnerparken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken/Bewohnerparken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtiges Parken/Bewohnerparken: Mo-Sa 8-20",
@@ -39408,7 +39408,7 @@
     "uid": "1023"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenfreies Parken",
     "external_identifiers": [],
     "fee_description": "Gebührenfreies Parken",
@@ -42562,7 +42562,7 @@
     "uid": "1102"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken/Bewohnerparken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken/Bewohnerparken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtiges Parken/Bewohnerparken: Mo-Sa 8-20",
@@ -42605,7 +42605,7 @@
     "uid": "1103"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken/Bewohnerparken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken/Bewohnerparken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtiges Parken/Bewohnerparken: Mo-Sa 8-20",
@@ -42648,7 +42648,7 @@
     "uid": "1104"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken/Bewohnerparken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken/Bewohnerparken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtiges Parken/Bewohnerparken: Mo-Sa 8-20",
@@ -42691,7 +42691,7 @@
     "uid": "1105"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken/Bewohnerparken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken/Bewohnerparken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtiges Parken/Bewohnerparken: Mo-Sa 8-20",
@@ -42734,7 +42734,7 @@
     "uid": "1106"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenfreies Parken",
     "external_identifiers": [],
     "fee_description": "Gebührenfreies Parken",
@@ -43074,7 +43074,7 @@
     "uid": "1116"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Parken mit Parkscheibe",
     "external_identifiers": [],
     "fee_description": "Parken mit Parkscheibe; Gebührenfrei: Mo-So 0-6 22-24; Mit Parkscheibe: Mo-So 6-22; Parkuhr: 30 min",
@@ -43108,7 +43108,7 @@
     "uid": "1117"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Parken mit Parkscheibe",
     "external_identifiers": [],
     "fee_description": "Parken mit Parkscheibe; Gebührenfrei: Mo-So 0-6 22-24; Mit Parkscheibe: Mo-So 6-22; Parkuhr: 30 min",
@@ -44204,7 +44204,7 @@
     "uid": "1145"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenfreies Parken",
     "external_identifiers": [],
     "fee_description": "Gebührenfreies Parken",
@@ -46598,7 +46598,7 @@
     "uid": "1208"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtig: Mo-Sa 8-20; Gebührenpflichtiges Parken: 60 min",
@@ -46709,7 +46709,7 @@
     "uid": "1211"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken/Bewohnerparken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken/Bewohnerparken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtiges Parken/Bewohnerparken: Mo-Sa 8-20",
@@ -47483,7 +47483,7 @@
     "uid": "1229"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken/Bewohnerparken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken/Bewohnerparken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtiges Parken/Bewohnerparken: Mo-Sa 8-20",
@@ -49860,7 +49860,7 @@
     "uid": "1287"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtig: Mo-Sa 8-20; Gebührenpflichtiges Parken: 60 min",
@@ -50915,7 +50915,7 @@
     "uid": "1313"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken/Bewohnerparken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken/Bewohnerparken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtiges Parken/Bewohnerparken: Mo-Sa 8-20",
@@ -52224,7 +52224,7 @@
     "uid": "1347"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken/Bewohnerparken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken/Bewohnerparken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtiges Parken/Bewohnerparken: Mo-Sa 8-20",
@@ -53632,7 +53632,7 @@
     "uid": "1381"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenfreies Parken",
     "external_identifiers": [],
     "fee_description": "Gebührenfreies Parken",
@@ -56652,7 +56652,7 @@
     "uid": "1464"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken/Bewohnerparken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken/Bewohnerparken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtiges Parken/Bewohnerparken: Mo-Sa 8-20",
@@ -56824,7 +56824,7 @@
     "uid": "1468"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken/Bewohnerparken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken/Bewohnerparken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtiges Parken/Bewohnerparken: Mo-Sa 8-20",
@@ -56867,7 +56867,7 @@
     "uid": "1469"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken/Bewohnerparken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken/Bewohnerparken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtiges Parken/Bewohnerparken: Mo-Sa 8-20",
@@ -57641,7 +57641,7 @@
     "uid": "1487"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken/Bewohnerparken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken/Bewohnerparken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtiges Parken/Bewohnerparken: Mo-Sa 8-20",
@@ -57872,7 +57872,7 @@
     "uid": "1493"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtig: Mo-Sa 8-20; Gebührenpflichtiges Parken: 60 min",
@@ -57906,7 +57906,7 @@
     "uid": "1494"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtig: Mo-Sa 8-20; Gebührenpflichtiges Parken: 60 min",
@@ -61060,7 +61060,7 @@
     "uid": "1582"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Gebührenpflichtiges Parken/Bewohnerparken",
     "external_identifiers": [],
     "fee_description": "Gebührenpflichtiges Parken/Bewohnerparken; Gebührenfrei: Mo-Sa 0-8 20-24 So 0-24; Gebührenpflichtiges Parken/Bewohnerparken: Mo-Sa 8-20",
@@ -63692,7 +63692,7 @@
     "uid": "1653"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Carsharing",
     "external_identifiers": [],
     "fee_description": "Carsharing",
@@ -64720,7 +64720,7 @@
     "uid": "1694"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Parken mit Parkscheibe",
     "external_identifiers": [],
     "fee_description": "Parken mit Parkscheibe",
@@ -64754,7 +64754,7 @@
     "uid": "1695"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Parken mit Parkscheibe",
     "external_identifiers": [],
     "fee_description": "Parken mit Parkscheibe",
@@ -64788,7 +64788,7 @@
     "uid": "1696"
   },
   {
-    "capacity": 0,
+    "capacity": 1,
     "description": "Parken mit Parkscheibe",
     "external_identifiers": [],
     "fee_description": "Parken mit Parkscheibe",
