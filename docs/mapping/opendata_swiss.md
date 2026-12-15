@@ -7,7 +7,8 @@ static GeoJSON. Each feature describes exactly one parking site (car or bike par
 * `realtime_data_updated_at` is set to the moment of import
 * `static_data_updated_at` is set to the moment of import
 * `lat` and `lon` are rounded to 7 decimals
-
+* `geometry.geometries[].type == Polygon` is mapped to ParkSite attribute `geojson`
+* prices are CHF 0.01 units, therefore currency is set as `CHF`
 
 ## Properties
 
@@ -16,8 +17,8 @@ static GeoJSON. Each feature describes exactly one parking site (car or bike par
 | id                                           | string                                                                  | 1           | uid                       |                                                                                |
 | geometry.geometries[].coordinates[0]         | decimal                                                                 | 1           | lon                       | `geometry.geometries[].type: Point` per feature is the site coordinate            |
 | geometry.geometries[].coordinates[1]         | decimal                                                                 | 1           | lat                       | `geometry.geometries[].type: Point` per feature is the site coordinate            |
-| properties.displayName                       | string                                                                  | 1           | name                      | Not unique e.g. `Veloparking Bern` appears multiple times                |
-| properties.operator                          | string                                                                  | 1           | operator_name             |                                                                          |
+| properties.displayName                       | string                                                                  | 1           | name                      | Not unique e.g. `Veloparking Bern` appears multiple times               |
+| properties.operator                          | string                                                                  | 1           | operator_name             | The values with `Sonstige` should be ignored                                                |
 | properties.parkingFacilityCategory           | [parkingFacilityCategory](#ParkingFacilityCategory)                     | 1           | purpose                   |                                                                        |
 | properties.parkingFacilityType               | [parkingFacilityType](#ParkingFacilityType)                             | 1           | type, park_and_ride_type  |                                                                                          |
 | properties.address                           | [address](#Address)                                                     | 1           | address                   | The object is always present, but `addressLine` or street address has `null` values sometimes |
@@ -25,14 +26,14 @@ static GeoJSON. Each feature describes exactly one parking site (car or bike par
 | properties.operationTime                     | [operationTime](#OperationTime)                                         | ?           | opening_hours             |                                                                       |
 | properties.additionalInformationForCustomers | [additionalInformationForCustomers](#AdditionalInformationForCustomers) | ?           | description               |                                                                                 |
 | properties.salesChannels                     | [salesChannels](#SalesChannels)                                         | *           | fee_description           |                                                                                  |
-| properties.pricingModel                      | [pricingModel](#PricingModel)                                           | ?           | has_fee                   | If not `null` or `{}` then `has_fee: true`                                          |
+| properties.pricingModel                      | [pricingModel](#PricingModel)                                           | ?           | tariffs, has_fee          | If not `null` or `{}` then `has_fee: true`  See [pricingModel](#PricingModel)                                       |
 | properties.bikeFacilityTraits                | [bikeFacilityTraits](#BikeFacilityTraits)                               | *           | description               | See [bikeFacilityTraits](#BikeFacilityTraits)             |
 | properties.publicAccess                      | boolean                                                                 | 1           |                           | Only parking facilities with `publicAccess: true` are integrated           |
 | properties.poiLevel                          | integer                                                                 | 1           | type                      | Hierarchy level e.g. `-1` = `type: UNDERGROUND`           |
 | properties.temporaryInformationForCustomers  | [temporaryInformationForCustomers](#TemporaryInformationForCustomers)   | ?           | description               | See [temporaryInformationForCustomers](#TemporaryInformationForCustomers)                  |
 | properties.callToAction                      | [callToAction](#CallToAction)                                           | ?           |                           | Deep links into SBB apps or external apps. See [callToAction](#CallToAction)          |
 | properties.currentEstimatedOccupancy         | decimal                                                                 | ?           | has_realtime_data, realtime_free_capacity  | If not `null` or not `""`, then `has_realtime_data: true`. See [RealtimeParkingSites](#RealtimeParkingSites)  |
-| properties.currentEstimatedOccupancyLevel         | [currentEstimatedOccupancyLevel](#CurrentEstimatedOccupancyLevel)                                                                 | ?           |          |   |
+| properties.currentEstimatedOccupancyLevel    | [currentEstimatedOccupancyLevel](#CurrentEstimatedOccupancyLevel)                                                                 | ?           |          |   |
 
 
 
@@ -135,10 +136,10 @@ are present and both times are `00:00:00`, the result is `24/7`.
 | Field                                                        | Type                            | Cardinality | Mapping |
 |--------------------------------------------------------------|---------------------------------|-------------|---------|
 | minimumDuration                                              | integer                         | 1           |         |
-| maximumDuration                                              | integer                         | 1           |         |
-| maximumDayPrice                                              | integer                         | ?           |         |
-| viableIncrement                                              | integer                         | 1           |         |
-| priceSegments                                                | [priceSegments](#PriceSegments) | ?           |         |
+| maximumDuration                                              | integer                         | 1           | tariff.options[0].components[].max_duration         |
+| maximumDayPrice                                              | integer                         | ?           | tariff.max_price        |
+| viableIncrement                                              | integer                         | 1           | tariff.options[0].components[].step_size        | Minutes; convert to ISO 8601 `PT{n}M`.
+| priceSegments                                                | [priceSegments](#PriceSegments) | ?           | options[0].components[]        |
 | monthlyTicketPrice                                           | integer                         | ?           |         |
 | yearlyTicketPrice                                            | integer                         | ?           |         |
 | monthlyTicketPriceWithPublicTransportSeasonTicketDiscount    | integer                         | ?           |         |
@@ -149,8 +150,8 @@ are present and both times are `00:00:00`, the result is `24/7`.
 
 | Field        | Type    | Cardinality | Mapping |
 |--------------|---------|-------------|---------|
-| startingFrom | integer | 1           |         |
-| price        | integer | 1           |         |
+| startingFrom | integer | 1           | components[].min_duration        |
+| price        | integer | 1           | components[].price        |
 
 
 ### BikeFacilityTraits
