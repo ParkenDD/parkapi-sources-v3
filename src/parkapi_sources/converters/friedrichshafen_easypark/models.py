@@ -138,11 +138,11 @@ class FriedrichshafenEasyParkRowInput:
 
     def _get_capacity(self) -> int:
         if self.park_angle == FriedrichshafenParkingSiteOrientation.PARALLEL:
-            return int(self.length / Decimal('5'))
+            return max(int(self.length / Decimal('5')), 1)
         if self.park_angle == FriedrichshafenParkingSiteOrientation.PERPENDICULAR:
-            return int(self.length / Decimal('2.5'))
+            return max(int(self.length / Decimal('2.5')), 1)
         if self.park_angle == FriedrichshafenParkingSiteOrientation.DIAGONAL:
-            return int(self.length / Decimal('3'))
+            return max(int(self.length / Decimal('3')), 1)
 
         # Will never happen as long as FriedrichshafenParkingSiteOrientation does not change
         raise ValueError(f'Unknown orientation: {self.park_angle}')

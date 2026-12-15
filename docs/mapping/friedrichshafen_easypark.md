@@ -42,7 +42,8 @@ skipping the fields which are not set.
 ### ParkAngleCapacity
 
 Since the capacity information is not provided, the field `length` (in metres) is used to calculate `capacity`.
-The result of the capacity should be rounded down to whole numbers e.g. if `length/5 = 1.9` then `capacity: 1`
+The result of the capacity should be rounded down to whole numbers e.g. if `length/5 = 1.9` then `capacity: 1`.
+As ParkingSites with a capacity of zero, do not make sense, they are set to 1, even if the calculation would result in 0.
 
 | Key           | Mapping      | Comment                                                                                                                                         |
 |---------------|--------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
