@@ -8,7 +8,9 @@ static GeoJSON. Each feature describes exactly one parking site (car or bike par
 * `static_data_updated_at` is set to the moment of import
 * `lat` and `lon` are rounded to 7 decimals
 * `geometry.geometries[].type == Polygon` is mapped to ParkSite attribute `geojson`
-* prices are CHF 0.01 units, therefore currency is set as `CHF`
+* `tariffs.currency` is set as `CHF` since `properties.pricingModel` are in CHF 0.01 units
+* `tariffs.tax_rate` is set as `0.081`
+* `tariffs.updated_at` is set to time of import `static_data_updated_at`
 
 ## Properties
 
@@ -26,7 +28,7 @@ static GeoJSON. Each feature describes exactly one parking site (car or bike par
 | properties.operationTime                     | [operationTime](#OperationTime)                                         | ?           | opening_hours             |                                                                       |
 | properties.additionalInformationForCustomers | [additionalInformationForCustomers](#AdditionalInformationForCustomers) | ?           | description               |                                                                                 |
 | properties.salesChannels                     | [salesChannels](#SalesChannels)                                         | *           | fee_description           |                                                                                  |
-| properties.pricingModel                      | [pricingModel](#PricingModel)                                           | ?           | tariffs, has_fee          | If not `null` or `{}` then `has_fee: true`  See [pricingModel](#PricingModel)                                       |
+| properties.pricingModel                      | [pricingModel](#PricingModel)                                           | ?           | tariffs, has_fee          | if `properties.pricingModel.priceSegments[0].price > 0` and `properties.pricingModel` not `null` or `{}`, then `has_fee: true`  See [pricingModel](#PricingModel)                                       |
 | properties.bikeFacilityTraits                | [bikeFacilityTraits](#BikeFacilityTraits)                               | *           | description               | See [bikeFacilityTraits](#BikeFacilityTraits)             |
 | properties.publicAccess                      | boolean                                                                 | 1           |                           | Only parking facilities with `publicAccess: true` are integrated           |
 | properties.poiLevel                          | integer                                                                 | 1           | type                      | Hierarchy level e.g. `-1` = `type: UNDERGROUND`           |
@@ -133,25 +135,25 @@ are present and both times are `00:00:00`, the result is `24/7`.
 
 ### PricingModel
 
-| Field                                                        | Type                            | Cardinality | Mapping |
-|--------------------------------------------------------------|---------------------------------|-------------|---------|
-| minimumDuration                                              | integer                         | 1           |         |
-| maximumDuration                                              | integer                         | 1           | tariff.options[0].components[].max_duration         |
-| maximumDayPrice                                              | integer                         | ?           | tariff.max_price        |
-| viableIncrement                                              | integer                         | 1           | tariff.options[0].components[].step_size        | Minutes; convert to ISO 8601 `PT{n}M`.
-| priceSegments                                                | [priceSegments](#PriceSegments) | ?           | options[0].components[]        |
-| monthlyTicketPrice                                           | integer                         | ?           |         |
-| yearlyTicketPrice                                            | integer                         | ?           |         |
-| monthlyTicketPriceWithPublicTransportSeasonTicketDiscount    | integer                         | ?           |         |
-| yearlyTicketPriceWithPublicTransportSeasonTicketDiscount     | integer                         | ?           |         |
+| Field                                                        | Type                            | Cardinality | Mapping | Comment |
+|--------------------------------------------------------------|---------------------------------|-------------|---------|---------|
+| minimumDuration                                              | integer                         | 1           | tariffs.options[0].components[].min_duration     | Minutes; minimum billing period  |
+| maximumDuration                                              | integer                         | 1           | tariffs.options[0].components[].max_duration     | Minutes; convert to ISO 8601 `PT{n}M`. |
+| maximumDayPrice                                              | integer                         | ?           | tariffs.max_price                              | CHF 0.01 units; divide by 100. The source caps the price per day |
+| viableIncrement                                              | integer                         | 1           | tariffs.options[0].components[].step_size      | Minutes; convert to ISO 8601 `PT{n}M`.
+| priceSegments                                                | [priceSegments](#PriceSegments) | ?           | tariffs.options[0].components[]        |
+| monthlyTicketPrice                                           | integer                         | ?           | tariffs.options[0].description | CHF 0.01 units; divide by 100. Appended to the `description` e.g. `Monthly ticket price: 9000` |
+| yearlyTicketPrice                                            | integer                         | ?           | tariffs.options[0].description | CHF 0.01 units; divide by 100. Appended to the `description` e.g. `Yearly ticket price: 90000`      |
+| monthlyTicketPriceWithPublicTransportSeasonTicketDiscount    | integer                         | ?           | tariffs.options[0].description | CHF 0.01 units; divide by 100. Appended to the `description` e.g. `Monthly ticket price with public transport season ticket discount: 9000`|
+| yearlyTicketPriceWithPublicTransportSeasonTicketDiscount     | integer                         | ?           | tariffs.options[0].description | CHF 0.01 units; divide by 100. Appended to the `description` e.g. `Yearly ticket price with public transport season ticket discount: 90000`        |
 
 
 ### PriceSegments
 
-| Field        | Type    | Cardinality | Mapping |
-|--------------|---------|-------------|---------|
-| startingFrom | integer | 1           | components[].min_duration        |
-| price        | integer | 1           | components[].price        |
+| Field        | Type    | Cardinality | Mapping | Comment |
+|--------------|---------|-------------|---------|---------|
+| startingFrom | integer | 1           | tariffs.components[].min_duration   | Minutes; convert to ISO 8601 `PT{n}M` |
+| price        | integer | 1           | tariffs.components[].price        | CHF 0.01 units; divide by 100. |
 
 
 ### BikeFacilityTraits
