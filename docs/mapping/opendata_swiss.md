@@ -8,7 +8,7 @@ static GeoJSON. Each feature describes exactly one parking site (car or bike par
 * `static_data_updated_at` is set to the moment of import
 * `lat` and `lon` are rounded to 7 decimals
 * `geometry.geometries[].type == Polygon` is mapped to ParkSite attribute `geojson`
-* `tariffs.currency` is set as `CHF` since `properties.pricingModel` are in CHF 0.01 units
+* `tariffs.currency` is set as `CHF`. Since `properties.pricingModel` are in CHF 0.01 units, each price attribute is divided by 100. Also each duration attribute is in Minutes.
 * `tariffs.tax_rate` is set as `0.081`
 * `tariffs.updated_at` is set to time of import `static_data_updated_at`
 
@@ -16,7 +16,7 @@ static GeoJSON. Each feature describes exactly one parking site (car or bike par
 
 | Field                                        | Type                                                                    | Cardinality | Mapping                   | Comment                                                                     |
 |----------------------------------------------|-------------------------------------------------------------------------|-------------|---------------------------|-----------------------------------------------------------------------------|
-| id                                           | string                                                                  | 1           | uid                       |                                                                                |
+| id                                           | string                                                                  | 1           | uid, tariffs.original_uid | Since datasource has no `tariff.original_uid`, use `{uid}-tariff` which is one tariff per parking site. e.g. `d9a713db-1059-418c-beca-1c7513063568-tariff`                                                                              |
 | geometry.geometries[].coordinates[0]         | decimal                                                                 | 1           | lon                       | `geometry.geometries[].type: Point` per feature is the site coordinate            |
 | geometry.geometries[].coordinates[1]         | decimal                                                                 | 1           | lat                       | `geometry.geometries[].type: Point` per feature is the site coordinate            |
 | properties.displayName                       | string                                                                  | 1           | name                      | Not unique e.g. `Veloparking Bern` appears multiple times               |
@@ -137,23 +137,23 @@ are present and both times are `00:00:00`, the result is `24/7`.
 
 | Field                                                        | Type                            | Cardinality | Mapping | Comment |
 |--------------------------------------------------------------|---------------------------------|-------------|---------|---------|
-| minimumDuration                                              | integer                         | 1           | tariffs.options[0].components[].min_duration     | Minutes; minimum billing period  |
-| maximumDuration                                              | integer                         | 1           | tariffs.options[0].components[].max_duration     | Minutes; convert to ISO 8601 `PT{n}M`. |
-| maximumDayPrice                                              | integer                         | ?           | tariffs.max_price                              | CHF 0.01 units; divide by 100. The source caps the price per day |
-| viableIncrement                                              | integer                         | 1           | tariffs.options[0].components[].step_size      | Minutes; convert to ISO 8601 `PT{n}M`.
-| priceSegments                                                | [priceSegments](#PriceSegments) | ?           | tariffs.options[0].components[]        |
-| monthlyTicketPrice                                           | integer                         | ?           | tariffs.options[0].description | CHF 0.01 units; divide by 100. Appended to the `description` e.g. `Monthly ticket price: 9000` |
-| yearlyTicketPrice                                            | integer                         | ?           | tariffs.options[0].description | CHF 0.01 units; divide by 100. Appended to the `description` e.g. `Yearly ticket price: 90000`      |
-| monthlyTicketPriceWithPublicTransportSeasonTicketDiscount    | integer                         | ?           | tariffs.options[0].description | CHF 0.01 units; divide by 100. Appended to the `description` e.g. `Monthly ticket price with public transport season ticket discount: 9000`|
-| yearlyTicketPriceWithPublicTransportSeasonTicketDiscount     | integer                         | ?           | tariffs.options[0].description | CHF 0.01 units; divide by 100. Appended to the `description` e.g. `Yearly ticket price with public transport season ticket discount: 90000`        |
+| minimumDuration                                              | integer                         | 1           | tariffs.options[].components[].min_duration     | Convert to ISO 8601 `PT{n}M`  |
+| maximumDuration                                              | integer                         | 1           | tariffs.options[].components[].max_duration     | Convert to ISO 8601 `PT{n}M`. |
+| maximumDayPrice                                              | integer                         | ?           | tariffs.max_price                              | The source caps the price per day |
+| viableIncrement                                              | integer                         | 1           | tariffs.options[].components[].step_size      | Convert to ISO 8601 `PT{n}M`.
+| priceSegments                                                | [priceSegments](#PriceSegments) | ?           | tariffs.options[].components[]        |
+| monthlyTicketPrice                                           | integer                         | ?           | tariffs.options[] | Set `description: Monthly ticket price`, `step_size: P1M` and `type: TIME` |
+| yearlyTicketPrice                                            | integer                         | ?           | tariffs.options[] | Set `description: Yearly ticket price`, `step_size: P1Y` and `type: TIME` |
+| monthlyTicketPriceWithPublicTransportSeasonTicketDiscount    | integer                         | ?           | tariffs.options[] | Set `description: Monthly ticket price with public transport season ticket discount`, `step_size: P1Y` and `type: TIME` |
+| yearlyTicketPriceWithPublicTransportSeasonTicketDiscount     | integer                         | ?           | tariffs.options[] | Set `description: Yearly ticket price with public transport season ticket discount`, `step_size: P1Y` and `type: TIME`    |
 
 
 ### PriceSegments
 
 | Field        | Type    | Cardinality | Mapping | Comment |
 |--------------|---------|-------------|---------|---------|
-| startingFrom | integer | 1           | tariffs.components[].min_duration   | Minutes; convert to ISO 8601 `PT{n}M` |
-| price        | integer | 1           | tariffs.components[].price        | CHF 0.01 units; divide by 100. |
+| startingFrom | integer | 1           | tariffs.components[].min_duration   | Convert to ISO 8601 `PT{n}M`, and omit when `0`. Also sets `tariffs.components[].max_duration` of the previous component to the same value.  |
+| price        | integer | 1           | tariffs.components[].price        | Each `tariffs.components[]` gets `type: TIME` and `step_size` from `pricingModel.viableIncrement`|
 
 
 ### BikeFacilityTraits
