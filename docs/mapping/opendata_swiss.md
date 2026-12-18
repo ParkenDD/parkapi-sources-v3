@@ -14,28 +14,28 @@ static GeoJSON. Each feature describes exactly one parking site (car or bike par
 
 ## Properties
 
-| Field                                        | Type                                                                    | Cardinality | Mapping                   | Comment                                                                     |
-|----------------------------------------------|-------------------------------------------------------------------------|-------------|---------------------------|-----------------------------------------------------------------------------|
-| id                                           | string                                                                  | 1           | uid, tariffs.original_uid | Since datasource has no `tariff.original_uid`, use `{uid}-tariff` which is one tariff per parking site. e.g. `d9a713db-1059-418c-beca-1c7513063568-tariff`                                                                              |
-| geometry.geometries[].coordinates[0]         | decimal                                                                 | 1           | lon                       | `geometry.geometries[].type: Point` per feature is the site coordinate            |
-| geometry.geometries[].coordinates[1]         | decimal                                                                 | 1           | lat                       | `geometry.geometries[].type: Point` per feature is the site coordinate            |
-| properties.displayName                       | string                                                                  | 1           | name                      | Not unique e.g. `Veloparking Bern` appears multiple times               |
-| properties.operator                          | string                                                                  | 1           | operator_name             | The values with `Sonstige` should be ignored                                                |
-| properties.parkingFacilityCategory           | [parkingFacilityCategory](#ParkingFacilityCategory)                     | 1           | purpose                   |                                                                        |
-| properties.parkingFacilityType               | [parkingFacilityType](#ParkingFacilityType)                             | 1           | type, park_and_ride_type  |                                                                                          |
-| properties.address                           | [address](#Address)                                                     | 1           | address                   | The object is always present, but `addressLine` or street address has `null` values sometimes |
-| properties.capacities                        | [capacities](#Capacities)                                               | 1           | capacity, restrictions    | Has entries per restriction types and all category types with `capacities[].total > 0` is summed together as the parking sites capacity                 |
-| properties.operationTime                     | [operationTime](#OperationTime)                                         | ?           | opening_hours             |                                                                       |
-| properties.additionalInformationForCustomers | [additionalInformationForCustomers](#AdditionalInformationForCustomers) | ?           | description               |                                                                                 |
-| properties.salesChannels                     | [salesChannels](#SalesChannels)                                         | *           | fee_description           |                                                                                  |
-| properties.pricingModel                      | [pricingModel](#PricingModel)                                           | ?           | tariffs, has_fee          | if `properties.pricingModel.priceSegments[0].price > 0` and `properties.pricingModel` not `null` or `{}`, then `has_fee: true`  See [pricingModel](#PricingModel)                                       |
-| properties.bikeFacilityTraits                | [bikeFacilityTraits](#BikeFacilityTraits)                               | *           | description               | See [bikeFacilityTraits](#BikeFacilityTraits)             |
-| properties.publicAccess                      | boolean                                                                 | 1           |                           | Only parking facilities with `publicAccess: true` are integrated           |
-| properties.poiLevel                          | integer                                                                 | 1           | type                      | Hierarchy level e.g. `-1` = `type: UNDERGROUND`           |
-| properties.temporaryInformationForCustomers  | [temporaryInformationForCustomers](#TemporaryInformationForCustomers)   | ?           | description               | See [temporaryInformationForCustomers](#TemporaryInformationForCustomers)                  |
-| properties.callToAction                      | [callToAction](#CallToAction)                                           | ?           |                           | Deep links into SBB apps or external apps. See [callToAction](#CallToAction)          |
-| properties.currentEstimatedOccupancy         | decimal                                                                 | ?           | has_realtime_data, realtime_free_capacity  | If not `null` or not `""`, then `has_realtime_data: true`. See [RealtimeParkingSites](#RealtimeParkingSites)  |
-| properties.currentEstimatedOccupancyLevel    | [currentEstimatedOccupancyLevel](#CurrentEstimatedOccupancyLevel)                                                                 | ?           |          |   |
+| Field                                        | Type                                                                    | Cardinality | Mapping                                    | Comment                                                                                                                                                            |
+|----------------------------------------------|-------------------------------------------------------------------------|-------------|--------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| id                                           | string                                                                  | 1           | uid, tariffs.original_uid                  | Since datasource has no `tariff.original_uid`, use `{uid}-tariff` which is one tariff per parking site. e.g. `d9a713db-1059-418c-beca-1c7513063568-tariff`         |
+| geometry.geometries[].coordinates[0]         | decimal                                                                 | 1           | lon                                        | `geometry.geometries[].type: Point` per feature is the site coordinate                                                                                             |
+| geometry.geometries[].coordinates[1]         | decimal                                                                 | 1           | lat                                        | `geometry.geometries[].type: Point` per feature is the site coordinate                                                                                             |
+| properties.displayName                       | string                                                                  | 1           | name                                       | Not unique e.g. `Veloparking Bern` appears multiple times                                                                                                          |
+| properties.operator                          | string                                                                  | 1           | operator_name                              | The values with `Sonstige` should be ignored                                                                                                                       |
+| properties.parkingFacilityCategory           | [parkingFacilityCategory](#ParkingFacilityCategory)                     | 1           | purpose                                    |                                                                                                                                                                    |
+| properties.parkingFacilityType               | [parkingFacilityType](#ParkingFacilityType)                             | 1           | type, park_and_ride_type                   |                                                                                                                                                                    |
+| properties.address                           | [address](#Address)                                                     | 1           | address                                    | The object is always present, but `addressLine` or street address has `null` values sometimes                                                                      |
+| properties.capacities                        | [capacities](#Capacities)                                               | 1           | capacity, restrictions                     | Has entries per restriction types and all category types with `capacities[].total > 0` is summed together as the parking sites capacity                            |
+| properties.operationTime                     | [operationTime](#OperationTime)                                         | ?           | opening_hours                              |                                                                                                                                                                    |
+| properties.additionalInformationForCustomers | [additionalInformationForCustomers](#AdditionalInformationForCustomers) | ?           | description                                |                                                                                                                                                                    |
+| properties.salesChannels                     | [salesChannels](#SalesChannels)                                         | *           | fee_description                            |                                                                                                                                                                    |
+| properties.pricingModel                      | [pricingModel](#PricingModel)                                           | ?           | tariffs, has_fee                           | if `properties.pricingModel.priceSegments[0].price > 0` and `properties.pricingModel` not `null` or `{}`, then `has_fee: true`  See [pricingModel](#PricingModel)  |
+| properties.bikeFacilityTraits                | [bikeFacilityTraits](#BikeFacilityTraits)                               | *           | description                                | See [bikeFacilityTraits](#BikeFacilityTraits)                                                                                                                      |
+| properties.publicAccess                      | boolean                                                                 | 1           |                                            | Only parking facilities with `publicAccess: true` are integrated                                                                                                   |
+| properties.poiLevel                          | integer                                                                 | 1           | type                                       | Hierarchy level e.g. `-1` = `type: UNDERGROUND`                                                                                                                    |
+| properties.temporaryInformationForCustomers  | [temporaryInformationForCustomers](#TemporaryInformationForCustomers)   | ?           | description                                | See [temporaryInformationForCustomers](#TemporaryInformationForCustomers)                                                                                          |
+| properties.callToAction                      | [callToAction](#CallToAction)                                           | ?           |                                            | Deep links into SBB apps or external apps. See [callToAction](#CallToAction)                                                                                       |
+| properties.currentEstimatedOccupancy         | decimal                                                                 | ?           | has_realtime_data, realtime_free_capacity  | If not `null` or not `""`, then `has_realtime_data: true`. See [RealtimeParkingSites](#RealtimeParkingSites)                                                       |
+| properties.currentEstimatedOccupancyLevel    | [currentEstimatedOccupancyLevel](#CurrentEstimatedOccupancyLevel)       | ?           |                                            |                                                                                                                                                                    |
 
 
 
@@ -49,15 +49,15 @@ static GeoJSON. Each feature describes exactly one parking site (car or bike par
 
 ### ParkingFacilityType
 
-| Key                          | Mapping: park_and_ride_type | Mapping: type                                                          |
-|------------------------------|-----------------------------|----------------------------------------------------------------------|
-| PARK_AND_RAIL                | [ParkAndRideType.TRAIN]     | `OFF_STREET_PARKING_GROUND`|
-| PARKING                      |                             | `OFF_STREET_PARKING_GROUND`|
-| BIKE_PARKING                 |                             | If `properties.poiLevel` == 1 then `TWO_TIER` else `STANDS`           |
-| BIKE_PARKING_COVERED         |                             | If `properties.poiLevel` == 1 then `TWO_TIER` else `SHED`               |
-| BIKE_PARKING_SPACES          |                             | `FLOOR`                 |
-| BIKE_PARKING_SPACES_COVERED  |                             | `SHED`               |
-| BIKE_STATION                 |                             | if `properties.poiLevel` == 1 then `TWO_TIER` else `STANDS`               |
+| Key                          | Mapping: park_and_ride_type | Mapping: type                                                  |
+|------------------------------|-----------------------------|----------------------------------------------------------------|
+| PARK_AND_RAIL                | [ParkAndRideType.TRAIN]     | `OFF_STREET_PARKING_GROUND`                                    |
+| PARKING                      |                             | `OFF_STREET_PARKING_GROUND`                                    |
+| BIKE_PARKING                 |                             | If `properties.poiLevel` == 1 then `TWO_TIER` else `STANDS`    |
+| BIKE_PARKING_COVERED         |                             | If `properties.poiLevel` == 1 then `TWO_TIER` else `SHED`      |
+| BIKE_PARKING_SPACES          |                             | `FLOOR`                                                        |
+| BIKE_PARKING_SPACES_COVERED  |                             | `SHED`                                                         |
+| BIKE_STATION                 |                             | if `properties.poiLevel` == 1 then `TWO_TIER` else `STANDS`    |
 
 
 ### Address
@@ -71,20 +71,20 @@ static GeoJSON. Each feature describes exactly one parking site (car or bike par
 
 ### Capacities
 
-| Field        | Type                              | Cardinality | Mapping                           | Comment                          |
-|--------------|-----------------------------------|-------------|-----------------------------------|----------------------------------|
-| categoryType | [categoryType](#CategoryType)     | 1           | restrictions[].type               |                                  |
+| Field        | Type                              | Cardinality | Mapping                           | Comment                                                                                                        |
+|--------------|-----------------------------------|-------------|-----------------------------------|----------------------------------------------------------------------------------------------------------------|
+| categoryType | [categoryType](#CategoryType)     | 1           | restrictions[].type               |                                                                                                                |
 | total        | integer                           | 1           | capacity, restrictions[].capacity | `0` values should be ignored. The sum of all `capacities[].total > 0` entries is used as the site capacity.    |
 
 
 ### CategoryType
 
-| Key                     | Mapping                                                          | Comment                                                                 |
-|---------------------------|------------------------------------------------------------------|-------------------------------------------------------------------------|
-| STANDARD                  | capacity                                                         | Summed together with other category types as sites capacity                |
-| DISABLED_PARKING_SPACE    | capacity, restrictions[].type = `DISABLED`, restrictions[].capacity        | Summed together with other category types as sites capacity    |
-| WITH_CHARGING_STATION     | capacity, restrictions[].type = `CHARGING`, restrictions[].capacity        | Summed together with other category types as sites capacity |
-| RESERVABLE_PARKING_SPACE     | capacity        | Summed together with other category types as sites `capacity` |
+| Key                       | Mapping                                                                         | Comment                                                        |
+|---------------------------|---------------------------------------------------------------------------------|----------------------------------------------------------------|
+| STANDARD                  | capacity                                                                        | Summed together with other category types as sites capacity    |
+| DISABLED_PARKING_SPACE    | capacity, restrictions[].type = `DISABLED`, restrictions[].capacity             | Summed together with other category types as sites capacity    |
+| WITH_CHARGING_STATION     | capacity, restrictions[].type = `CHARGING`, restrictions[].capacity             | Summed together with other category types as sites capacity    |
+| RESERVABLE_PARKING_SPACE  | capacity                                                                        | Summed together with other category types as sites `capacity`  |
 
 
 ### OperationTime
@@ -135,25 +135,25 @@ are present and both times are `00:00:00`, the result is `24/7`.
 
 ### PricingModel
 
-| Field                                                        | Type                            | Cardinality | Mapping | Comment |
-|--------------------------------------------------------------|---------------------------------|-------------|---------|---------|
-| minimumDuration                                              | integer                         | 1           | tariffs.options[].components[].min_duration     | Convert to ISO 8601 `PT{n}M`  |
-| maximumDuration                                              | integer                         | 1           | tariffs.options[].components[].max_duration     | Convert to ISO 8601 `PT{n}M`. |
-| maximumDayPrice                                              | integer                         | ?           | tariffs.max_price                              | The source caps the price per day |
-| viableIncrement                                              | integer                         | 1           | tariffs.options[].components[].step_size      | Convert to ISO 8601 `PT{n}M`.
-| priceSegments                                                | [priceSegments](#PriceSegments) | ?           | tariffs.options[].components[]        |
-| monthlyTicketPrice                                           | integer                         | ?           | tariffs.options[] | Set `description: Monthly ticket price`, `step_size: P1M` and `type: TIME` |
-| yearlyTicketPrice                                            | integer                         | ?           | tariffs.options[] | Set `description: Yearly ticket price`, `step_size: P1Y` and `type: TIME` |
-| monthlyTicketPriceWithPublicTransportSeasonTicketDiscount    | integer                         | ?           | tariffs.options[] | Set `description: Monthly ticket price with public transport season ticket discount`, `step_size: P1Y` and `type: TIME` |
-| yearlyTicketPriceWithPublicTransportSeasonTicketDiscount     | integer                         | ?           | tariffs.options[] | Set `description: Yearly ticket price with public transport season ticket discount`, `step_size: P1Y` and `type: TIME`    |
+| Field                                                        | Type                            | Cardinality | Mapping                                      | Comment                                                                                                                 |
+|--------------------------------------------------------------|---------------------------------|-------------|----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
+| minimumDuration                                              | integer                         | 1           | tariffs.options[].components[].min_duration  | Convert to ISO 8601 `PT{n}M`                                                                                            |
+| maximumDuration                                              | integer                         | 1           | tariffs.options[].components[].max_duration  | Convert to ISO 8601 `PT{n}M`.                                                                                           |
+| maximumDayPrice                                              | integer                         | ?           | tariffs.max_price                            | The source caps the price per day                                                                                       |
+| viableIncrement                                              | integer                         | 1           | tariffs.options[].components[].step_size     | Convert to ISO 8601 `PT{n}M`.                                                                                           |
+| priceSegments                                                | [priceSegments](#PriceSegments) | ?           | tariffs.options[].components[]               | See [priceSegments](#PriceSegments)                                                                                     |
+| monthlyTicketPrice                                           | integer                         | ?           | tariffs.options[]                            | Set `description: Monthly ticket price`, `step_size: P1M` and `type: TIME`                                              |
+| yearlyTicketPrice                                            | integer                         | ?           | tariffs.options[]                            | Set `description: Yearly ticket price`, `step_size: P1Y` and `type: TIME`                                               |
+| monthlyTicketPriceWithPublicTransportSeasonTicketDiscount    | integer                         | ?           | tariffs.options[]                            | Set `description: Monthly ticket price with public transport season ticket discount`, `step_size: P1Y` and `type: TIME` |
+| yearlyTicketPriceWithPublicTransportSeasonTicketDiscount     | integer                         | ?           | tariffs.options[]                            | Set `description: Yearly ticket price with public transport season ticket discount`, `step_size: P1Y` and `type: TIME`  |
 
 
 ### PriceSegments
 
-| Field        | Type    | Cardinality | Mapping | Comment |
-|--------------|---------|-------------|---------|---------|
-| startingFrom | integer | 1           | tariffs.components[].min_duration   | Convert to ISO 8601 `PT{n}M`, and omit when `0`. Also sets `tariffs.components[].max_duration` of the previous component to the same value.  |
-| price        | integer | 1           | tariffs.components[].price        | Each `tariffs.components[]` gets `type: TIME` and `step_size` from `pricingModel.viableIncrement`|
+| Field        | Type    | Cardinality | Mapping                           | Comment                                                                                                                                      |
+|--------------|---------|-------------|-----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
+| startingFrom | integer | 1           | tariffs.components[].min_duration | Convert to ISO 8601 `PT{n}M`, and omit when `0`. Also sets `tariffs.components[].max_duration` of the previous component to the same value.  |
+| price        | integer | 1           | tariffs.components[].price        | Each `tariffs.components[]` gets `type: TIME` and `step_size` from `pricingModel.viableIncrement`                                            |
 
 
 ### BikeFacilityTraits
@@ -181,14 +181,6 @@ are present and both times are `00:00:00`, the result is `24/7`.
 
 ### RealtimeParkingSites
 
-| Field                                  | Mapping: realtime_free_capacity                                                                     | Comment                        |
-|----------------------------------------|-----------------------------------------------------------------------------------------------------|--------------------------------|
+| Field                                  | Mapping: realtime_free_capacity                       | Comment                                                                                               |
+|----------------------------------------|-------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
 | properties.currentEstimatedOccupancy   | round(capacities * (1.0 - currentEstimatedOccupancy)) | Where `capacities` is the sum of all `capacities[].total > 0` for `capacities[].categoryType` entries |
-
-
-### CurrentEstimatedOccupancyLevel
-| Value    | Mapping    | Comment           |
-|----------|------------|-------------------|
-| LOW      |            |                   |
-| MEDIUM   |            |                   |
-| HIGH     |            |                   |
