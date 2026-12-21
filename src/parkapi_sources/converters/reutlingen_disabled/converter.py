@@ -23,6 +23,9 @@ class ReutlingenDisabledPushConverter(CsvConverter, ParkingSpotBaseConverter):
         name='Stadt Reutlingen: Behindertenparkplätze',
         public_url='https://www.reutlingen.de',
         has_realtime_data=False,
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='Stadt Reutlingen',
     )
 
     header_mapping: dict[str, str] = {

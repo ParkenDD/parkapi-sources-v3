@@ -23,6 +23,9 @@ class VrsParkAndRidePushConverter(NormalizedXlsxConverter, ParkingSiteBaseConver
         name='Verband Region Stuttgart: Park and Ride',
         public_url='https://www.region-stuttgart.org/de/bereiche-aufgaben/mobilitaet/park-ride/',
         has_realtime_data=False,
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='Verband Region Stuttgart',
     )
 
     # If there are more tables with our defined format, it would make sense to move header_row to XlsxConverter

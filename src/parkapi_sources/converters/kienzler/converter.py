@@ -98,6 +98,9 @@ class KienzlerBikeAndRidePullConverter(KienzlerBasePullConverter):
         has_realtime_data=True,
         public_url='https://www.bikeandridebox.de',
         source_url='https://www.bikeandridebox.de',
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='Kienzler Stadtmobiliar GmbH',
     )
 
 
@@ -110,6 +113,9 @@ class KienzlerKarlsruhePullConverter(KienzlerBasePullConverter):
         has_realtime_data=True,
         public_url='https://www.bikeandridebox.de',
         source_url='https://www.bikeandridebox.de',
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='Kienzler Stadtmobiliar GmbH',
     )
 
 
@@ -122,6 +128,9 @@ class KienzlerNeckarsulmPullConverter(KienzlerBasePullConverter):
         has_realtime_data=True,
         public_url='https://www.bikeandridebox.de',
         source_url='https://www.bikeandridebox.de',
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='Kienzler Stadtmobiliar GmbH',
     )
 
 
@@ -134,6 +143,9 @@ class KienzlerOffenburgPullConverter(KienzlerBasePullConverter):
         has_realtime_data=True,
         public_url='https://www.fahrradparken-in-offenburg.de',
         source_url='https://www.fahrradparken-in-offenburg.de',
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='Kienzler Stadtmobiliar GmbH',
     )
 
 
@@ -146,6 +158,9 @@ class KienzlerRadSafePullConverter(KienzlerBasePullConverter):
         has_realtime_data=True,
         public_url='https://www.rad-safe.de',
         source_url='https://www.rad-safe.de',
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='Kienzler Stadtmobiliar GmbH',
     )
 
 
@@ -158,6 +173,9 @@ class KienzlerStuttgartPullConverter(KienzlerBasePullConverter):
         has_realtime_data=True,
         public_url='https://stuttgart.bike-and-park.de',
         source_url='https://stuttgart.bike-and-park.de',
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='Kienzler Stadtmobiliar GmbH',
     )
 
 
@@ -170,6 +188,9 @@ class KienzlerVrnPullConverter(KienzlerBasePullConverter):
         has_realtime_data=True,
         public_url='https://www.vrnradbox.de',
         source_url='https://www.vrnradbox.de',
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='Kienzler Stadtmobiliar GmbH',
     )
 
 
@@ -182,6 +203,9 @@ class KienzlerVVSPullConverter(KienzlerBasePullConverter):
         has_realtime_data=True,
         public_url='https://vvs.bike-and-park.de',
         source_url='https://vvs.bike-and-park.de',
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='Kienzler Stadtmobiliar GmbH',
     )
 
 
@@ -198,6 +222,9 @@ class KienzlerUlmPullConverter(KienzlerBasePullConverter):
         has_realtime_data=True,
         public_url='https://ulm.bike-and-park.de',
         source_url='https://ulm.bike-and-park.de',
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='Kienzler Stadtmobiliar GmbH',
     )
 
     def __init__(self, *args, **kwargs):

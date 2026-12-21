@@ -25,6 +25,9 @@ class PforzheimPushConverter(JsonConverter, ParkingSiteBaseConverter):
         name='Stadt Pforzheim',
         public_url='https://www.pforzheim.de',
         has_realtime_data=False,
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='Stadt Pforzheim',
     )
 
     def handle_json(self, data: dict | list) -> tuple[list[StaticParkingSiteInput], list[ImportParkingSiteException]]:

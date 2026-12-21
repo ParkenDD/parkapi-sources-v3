@@ -19,6 +19,9 @@ class GoldbeckPushConverter(NormalizedXlsxConverter, ParkingSiteBaseConverter):
         name='GOLDBECK Parking Services GmbH',
         public_url='https://www.goldbeck-parking.de',
         has_realtime_data=False,
+        attribution_license='Datenlizenz Deutschland – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='GOLDBECK Parking Services GmbH',
     )
 
     purpose_mapping: dict[str, str] = {
@@ -26,7 +29,7 @@ class GoldbeckPushConverter(NormalizedXlsxConverter, ParkingSiteBaseConverter):
         'Fahrrad': 'BIKE',
     }
 
-    supervision_type_mapping: dict[str, str] = {
+    supervision_type_mapping: dict[bool, str] = {
         True: 'YES',
         False: 'NO',
     }

@@ -28,6 +28,8 @@ class HerrenbergPullConverter(ParkingSitePullConverter):
         public_url='https://www.herrenberg.de/de/Stadtleben/Erlebnis-Herrenberg/Service/Parkplaetze',
         source_url='https://api.stadtnavi.de/herrenberg/parking/parkapi.json',
         timezone='Europe/Berlin',
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
         attribution_contributor='Stadt Herrenberg',
         has_realtime_data=True,
     )

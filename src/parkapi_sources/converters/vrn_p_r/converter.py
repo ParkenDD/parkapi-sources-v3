@@ -26,6 +26,9 @@ class VrnParkAndRidePullConverter(ParkingSitePullConverter, ABC):
         public_url='https://www.vrn.de/opendata/datasets/pr-parkplaetze-mit-vrn-parksensorik',
         timezone='Europe/Berlin',
         has_realtime_data=True,
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='Verkehrsverbund Rhein-Neckar GmbH',
     )
 
     def _get_feature_inputs(self) -> tuple[list[VrnParkAndRideFeaturesInput], list[ImportParkingSiteException]]:

@@ -63,6 +63,9 @@ class ParkRaumCheckKehlPushConverter(ParkRaumCheckBasePushConverter):
         name='Stadt Kehl: ParkRaumCheck',
         has_realtime_data=False,
         public_url='https://www.kehl.de/im+fokus/fokusthema+nr_+2/parkpad',
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='Stadt Kehl',
     )
     parking_site_validator = DataclassValidator(KehlFeatureInput)
 

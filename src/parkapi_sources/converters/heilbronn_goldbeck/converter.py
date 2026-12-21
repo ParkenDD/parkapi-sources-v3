@@ -28,6 +28,9 @@ class HeilbronnGoldbeckPullConverter(ParkingSitePullConverter):
         public_url='https://www.stadtwerke-heilbronn.de/swh/parken-und-laden/parken/',
         source_url='https://control.goldbeck-parking.de',
         has_realtime_data=True,
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='Stadt Heilbronn',
     )
 
     def get_static_parking_sites(self) -> tuple[list[StaticParkingSiteInput], list[ImportParkingSiteException]]:

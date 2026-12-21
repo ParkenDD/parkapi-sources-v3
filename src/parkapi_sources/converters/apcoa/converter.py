@@ -31,6 +31,9 @@ class ApcoaPullConverter(ParkingSitePullConverter):
         public_url='https://devzone.apcoa-services.com/',
         source_url='https://api.apcoa-services.com/carpark/v4/Carparks',
         has_realtime_data=False,  # ATM only static data can be called from the API
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='APCOA Parking Holdings GmbH',
     )
 
     def get_static_parking_sites(self) -> tuple[list[StaticParkingSiteInput], list[ImportParkingSiteException]]:

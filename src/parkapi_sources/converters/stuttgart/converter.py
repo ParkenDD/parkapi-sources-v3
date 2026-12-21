@@ -25,7 +25,8 @@ class StuttgartPushConverter(ParkingFacilityMixin, ParkingFacilityStatusMixin, X
         uid='stuttgart',
         name='Stadt Stuttgart',
         attribution_contributor='Landeshauptstadt Stuttgart, Tiefbauamt',
-        attribution_license='dl-de/by-2-0',
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
         has_realtime_data=True,
     )
 

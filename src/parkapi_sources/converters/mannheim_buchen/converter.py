@@ -24,6 +24,9 @@ class MannheimPushConverter(ParkApiConverter):
         public_url='https://www.parken-mannheim.de',
         timezone='Europe/Berlin',
         has_realtime_data=True,
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='Stadt Mannheim',
     )
 
 
@@ -36,4 +39,7 @@ class BuchenPushConverter(ParkApiConverter):
         public_url='https://www.buchen.de/ueber-buchen/kostenlos-parken.html',
         timezone='Europe/Berlin',
         has_realtime_data=True,
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='Stadt Buchen',
     )
