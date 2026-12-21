@@ -32,6 +32,9 @@ class PbwPullConverter(ParkingSitePullConverter):
         name='Parkraumgesellschaft Baden-Württemberg',
         public_url='https://www.pbw.de',
         has_realtime_data=True,
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='Parkraumgesellschaft Baden-Württemberg',
     )
 
     def get_static_parking_sites(self) -> tuple[list[StaticParkingSiteInput], list[ImportParkingSiteException]]:

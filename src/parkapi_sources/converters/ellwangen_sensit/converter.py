@@ -29,6 +29,9 @@ class EllwangenSensitPullConverter(ParkingSitePullConverter):
         public_url='https://ellwangen.nedapparking.com',
         source_url='https://ellwangen.nedapparking.com/api/v1/parkingLots',
         has_realtime_data=True,
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='Stadt Ellwangen',
     )
 
     def get_static_parking_sites(self) -> tuple[list[StaticParkingSiteInput], list[ImportParkingSiteException]]:

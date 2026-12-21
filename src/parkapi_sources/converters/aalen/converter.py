@@ -25,6 +25,9 @@ class AalenPullConverter(ParkingSitePullConverter, StaticGeojsonDataMixin):
         source_url='https://www.sw-aalen.de/privatkunden/dienstleistungen/parken/parkhausbelegung.json',
         timezone='Europe/Berlin',
         has_realtime_data=True,
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='Stadtwerke Aalen GmbH',
     )
 
     def get_static_parking_sites(self) -> tuple[list[StaticParkingSiteInput], list[ImportParkingSiteException]]:

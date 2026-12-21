@@ -19,6 +19,9 @@ class HuefnerPushConverter(NormalizedXlsxConverter, ParkingSiteBaseConverter):
         name='PARK SERVICE HÜFNER GmbH & Co. KG',
         public_url='https://www.ps-huefner.de/parken.php',
         has_realtime_data=False,
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='PARK SERVICE HÜFNER GmbH & Co. KG',
     )
 
     purpose_mapping: dict[str, str] = {

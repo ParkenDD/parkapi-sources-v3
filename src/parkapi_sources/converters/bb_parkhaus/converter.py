@@ -19,6 +19,9 @@ class BBParkhausPushConverter(NormalizedXlsxConverter, ParkingSiteBaseConverter)
         name='B+B Parkhaus GmbH & Co. KG',
         public_url='https://www.bb-parkhaus.de',
         has_realtime_data=False,
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='B+B Parkhaus GmbH & Co. KG',
     )
 
     purpose_mapping: dict[str, str] = {

@@ -30,6 +30,9 @@ class FriedrichshafenSensorsPullConverter(
         timezone='Europe/Berlin',
         has_realtime_data=True,
         public_url='https://www.friedrichshafen.de/wirtschaft-mobilitaet/anreise-parken/parken/',
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='Stadt Friedrichshafen',
     )
 
     def get_static_parking_spots(self) -> tuple[list[StaticParkingSpotInput], list[ImportParkingSpotException]]:
