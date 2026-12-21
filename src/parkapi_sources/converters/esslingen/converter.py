@@ -21,6 +21,9 @@ class EsslingenPushConverter(JsonConverter, ParkingSiteBaseConverter):
         name='Esslingen',
         has_realtime_data=False,
         public_url='https://www.esslingen.de/mobilitaet-und-klimaschutz/parken',
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='Stadt Esslingen am Neckar',
     )
     geojson_validator = DataclassValidator(GeojsonInput)
     esslingen_parking_site_validator = DataclassValidator(EsslingenParkingSiteFeatureInput)

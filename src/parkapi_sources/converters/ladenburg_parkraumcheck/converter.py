@@ -22,6 +22,9 @@ class LadenburgParkraumcheckPushConverter(JsonConverter, ParkingSiteBaseConverte
         name='Ladenburg: Parkraumcheck',
         has_realtime_data=False,
         public_url='https://www.ladenburg.de/de/Entdecken-Geniessen/Parkplaetze',
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='Stadt Ladenburg',
     )
     geojson_validator = DataclassValidator(GeojsonInput)
     ladenburg_parkraumcheck_validator = DataclassValidator(LadenburgParkraumcheckParkingSiteInput)

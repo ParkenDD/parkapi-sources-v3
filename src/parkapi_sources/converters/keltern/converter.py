@@ -22,6 +22,9 @@ class KelternPushConverter(XlsxConverter, ParkingSiteBaseConverter):
         name='Gemeinde Keltern',
         public_url='https://www.keltern.de/startseite',
         has_realtime_data=False,
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='Gemeinde Keltern',
     )
 
     def handle_xlsx(self, workbook: Workbook) -> tuple[list[StaticParkingSiteInput], list[ImportParkingSiteException]]:

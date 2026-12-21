@@ -41,6 +41,9 @@ class UlmSensorsPullConverter(ParkingSpotPullConverter, ParkingSitePullConverter
         source_url='https://citysens-iot.swu.de',
         has_realtime_data=True,
         public_url='https://www.ulm.de/leben-in-ulm/digitale-stadt/im-digitalen-wandel/mobilitaet',
+        attribution_license='Datenlizenz Deutschland – Namensnennung – Version 2.0',
+        attribution_url='https://www.govdata.de/dl-de/by-2-0',
+        attribution_contributor='Stadt Ulm',
     )
 
     def get_static_parking_sites(self) -> tuple[list[StaticParkingSiteInput], list[ImportParkingSiteException]]:
