@@ -28,7 +28,7 @@ class PbwMapper:
             name=parking_site_detail_input.objekt.name,
             purpose=PurposeType.CAR,
             operator_name='Parkraumgesellschaft Baden-Württemberg mbH',
-            public_url=f'https://www.pbw.de/?menu=parkplatz-finder&search=*{str(parking_site_detail_input.id)}',
+            public_url=f'https://www.pbw.de/parken/detail/{parking_site_detail_input.id}',
             static_data_updated_at=datetime.now(tz=timezone.utc),
             address=(
                 f'{parking_site_detail_input.objekt.strasse}, '
